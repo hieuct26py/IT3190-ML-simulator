@@ -1,0 +1,1096 @@
+[
+  {
+    "id": "ML_20221_001",
+    "stt": 27,
+    "source": "20221",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước"
+      },
+      {
+        "id": "B",
+        "text": "Đúng, tất nhiên rồi"
+      },
+      {
+        "id": "C",
+        "text": "Không, nó là một chiến lược để đánh giá một mô hình"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Hold-out** là chiến lược chia tập dữ liệu thành tập huấn luyện và tập kiểm thử (hoặc validation) để **đánh giá hiệu quả của mô hình**, không phải phương pháp tiền xử lý hay hiểu dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_002",
+    "stt": 35,
+    "source": "20221",
+    "topic": "decision_tree",
+    "tag": "decision_tree_basics",
+    "type": "single_choice",
+    "question": "Cây quyết định ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát"
+      },
+      {
+        "id": "B",
+        "text": "là một phương pháp học có giám sát"
+      },
+      {
+        "id": "C",
+        "text": "là một phương pháp học không giám sát"
+      },
+      {
+        "id": "D",
+        "text": "là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Cây quyết định (Decision Tree) được huấn luyện từ tập dữ liệu có gán nhãn đầu ra (nhãn lớp trong phân loại hoặc giá trị mục tiêu trong hồi quy) để dự đoán cho dữ liệu mới, do đó đây là **phương pháp học có giám sát (supervised learning)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2,
+      29,
+      30
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_003",
+    "stt": 34,
+    "source": "20221",
+    "topic": "association_rules",
+    "tag": "apriori_complexity",
+    "type": "single_choice",
+    "question": "Một nút thắt cổ chai nghiêm trọng của thuật toán Apriori là",
+    "options": [
+      {
+        "id": "A",
+        "text": "sinh ứng viên"
+      },
+      {
+        "id": "B",
+        "text": "tìm các tập mục thường xuyên"
+      },
+      {
+        "id": "C",
+        "text": "số vòng lặp"
+      },
+      {
+        "id": "D",
+        "text": "cắt tỉa"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Nút thắt cổ chai kinh điển của thuật toán Apriori là bước **sinh ứng viên** (đặc biệt là tập ứng viên $C_2$ có số lượng $\\binom{|F_1|}{2}$ rất lớn) và việc phải quét cơ sở dữ liệu nhiều lần để đếm support cho các ứng viên này.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_004",
+    "stt": 29,
+    "source": "20221",
+    "topic": "probabilistic_model",
+    "tag": "bayes_classification",
+    "type": "single_choice",
+    "question": "Phân loại Bayes là",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một lớp các thuật toán mà sử dụng information gain"
+      },
+      {
+        "id": "B",
+        "text": "Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Phân loại Bayes** đưa ra quyết định gán nhãn dựa trên việc tính và tối đa hóa **xác suất hậu nghiệm** $P(C_k \\mid \\mathbf{x}) = \\frac{P(\\mathbf{x} \\mid C_k) P(C_k)}{P(\\mathbf{x})}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_005",
+    "stt": 32,
+    "source": "20221",
+    "topic": "neural_network",
+    "tag": "activation_function",
+    "type": "single_choice",
+    "question": "Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn"
+      },
+      {
+        "id": "B",
+        "text": "ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể"
+      },
+      {
+        "id": "C",
+        "text": "ReLUs chấp nhận mô hình học một đường quyết định phi tuyến"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "- Hàm $\\text{ReLU}(z) = \\max(0, z)$ có đạo hàm bằng $1$ với $z > 0$ và $0$ với $z < 0$, tính toán rất đơn giản và tránh hiện tượng triệt tiêu gradient (vanishing gradient) ở vùng dương, giúp lan truyền ngược nhanh hơn hàm Sigmoid (vốn đòi hỏi tính hàm mũ và có đạo hàm tối đa chỉ $0.25$).\n- Loại B vì cả ReLU và Sigmoid đều có thể dùng ở tầng đầu ra (tùy bài toán).\n- Loại C vì cả hai đều là hàm phi tuyến giúp mô hình học ranh giới phi tuyến.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_006",
+    "stt": 24,
+    "source": "20221",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "true_false",
+    "question": "Thuật toán K-means cho phân cụm đảm bảo hội tụ tới một điểm cực trị địa phương hoặc điểm dừng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Đúng**. Ở mỗi bước lặp của K-means (gán cụm và cập nhật tâm bằng trung bình), giá trị hàm mục tiêu SSE luôn giảm đơn điệu hoặc giữ nguyên; vì số cách phân hoạch hữu hạn, thuật toán **luôn hội tụ** sau hữu hạn bước tới một điểm dừng / cực tiểu địa phương.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6,
+      35
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_007",
+    "stt": 22,
+    "source": "20221",
+    "topic": "association_rules",
+    "tag": "apriori_complexity",
+    "type": "single_choice",
+    "question": "Số vòng lặp của thuật toán Apriori",
+    "options": [
+      {
+        "id": "A",
+        "text": "giảm khi kích thước tập mục thường xuyên lớn nhất tăng kích thước"
+      },
+      {
+        "id": "B",
+        "text": "tăng theo kích thước của dữ liệu"
+      },
+      {
+        "id": "C",
+        "text": "tăng theo kích thước của tập mục thường xuyên lớn nhất"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Thuật toán Apriori tìm tập mục thường xuyên theo từng mức kích thước $k = 1, 2, 3, \\ldots$ Do đó số vòng lặp bằng kích thước $k_{\\max}$ của tập mục thường xuyên lớn nhất (cộng 1 lần kiểm tra rỗng), tức **tăng theo kích thước tập mục thường xuyên lớn nhất**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_008",
+    "stt": 33,
+    "source": "20221",
+    "topic": "knn",
+    "tag": "knn_distance",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      },
+      {
+        "id": "B",
+        "text": "Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      },
+      {
+        "id": "C",
+        "text": "Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "k-NN dựa trên khoảng cách giữa các điểm dữ liệu. Nếu các thuộc tính số có miền giá trị chênh lệch lớn (dù ít hay nhiều thuộc tính), thuộc tính có thang đo lớn sẽ chi phối hoàn toàn khoảng cách. Do đó, đưa các thuộc tính về cùng khoảng giá trị (chuẩn hóa) luôn giúp cải thiện chất lượng dự đoán.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_009",
+    "stt": 30,
+    "source": "20221",
+    "topic": "data_mining",
+    "tag": "data_mining_tasks",
+    "type": "single_choice",
+    "question": "Lựa chọn nào sau đây không là một bài toán của Khai phá dữ liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khám phá dữ liệu (Data exploration)"
+      },
+      {
+        "id": "B",
+        "text": "Phân cụm (Cluster analysis)"
+      },
+      {
+        "id": "C",
+        "text": "Biến đổi dữ liệu (Data Transformation)"
+      },
+      {
+        "id": "D",
+        "text": "Trích rút tri thức (Knowledge extraction)"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Biến đổi dữ liệu (Data Transformation)** là một bước thuộc giai đoạn **tiền xử lý dữ liệu** (như chuẩn hóa, rời rạc hóa), không phải là một bài toán khai phá dữ liệu (Data Mining task) như phân cụm, khám phá mẫu/tri thức.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_010",
+    "stt": 10,
+    "source": "20221",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "single_choice",
+    "question": "Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      },
+      {
+        "id": "C",
+        "text": "Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Đúng**. Học máy (Machine Learning) cung cấp các phương pháp học mô hình từ dữ liệu quá khứ để phân tích và dự đoán cho các quan sát mới trong tương lai (không nhằm tăng tốc phần cứng máy tính).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_011",
+    "stt": null,
+    "source": "20221",
+    "topic": "decision_tree",
+    "tag": "decision_tree_prediction",
+    "type": "single_choice",
+    "question": "Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo) ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "tất cả các đường đi trong cây"
+      },
+      {
+        "id": "B",
+        "text": "một đường đi duy nhất trong cây"
+      },
+      {
+        "id": "C",
+        "text": "đường đi có độ sâu lớn nhất trong cây"
+      },
+      {
+        "id": "D",
+        "text": "đường đi có độ sâu nhỏ nhất trong cây"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Khi dự đoán nhãn cho một mẫu mới trên cây quyết định, tại mỗi nút trong chỉ chọn đúng một nhánh thỏa mãn điều kiện thuộc tính, do đó mẫu chỉ duyệt theo **một đường đi duy nhất từ nút gốc xuống một nút lá**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_012",
+    "stt": 13,
+    "source": "20221",
+    "topic": "probabilistic_model",
+    "tag": "observed_variable",
+    "type": "single_choice",
+    "question": "Một biến quan sát được có thể biểu diễn",
+    "options": [
+      {
+        "id": "A",
+        "text": "bất kể thứ gì"
+      },
+      {
+        "id": "B",
+        "text": "một sự kiện mà không thể quan sát được"
+      },
+      {
+        "id": "C",
+        "text": "một sự kiện mà có thể quan sát được hoặc không"
+      },
+      {
+        "id": "D",
+        "text": "một sự kiện mà có thể quan sát được trong thực tế"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Trong mô hình xác suất, **biến quan sát được (observed variable)** là biến biểu diễn những đại lượng/sự kiện có thể đo lường, quan sát trực tiếp được trong dữ liệu thực tế (trái ngược với biến ẩn - latent variable).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12,
+      13,
+      19
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_013",
+    "stt": 31,
+    "source": "20221",
+    "topic": "svm",
+    "tag": "hard_margin_svm",
+    "type": "single_choice",
+    "question": "Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm",
+    "options": [
+      {
+        "id": "A",
+        "text": "nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương"
+      },
+      {
+        "id": "B",
+        "text": "trên đường phân tách âm"
+      },
+      {
+        "id": "C",
+        "text": "trên đường phân tách dương"
+      },
+      {
+        "id": "D",
+        "text": "trên đường phân tách âm hoặc đường phân tách dương"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Trong hard-margin SVM, các **vector hỗ trợ** là những điểm huấn luyện nằm gần siêu phẳng phân tách nhất, thỏa mãn $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) = 1$, tức nằm đúng **trên hai siêu phẳng lề (đường phân tách âm hoặc dương)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      14,
+      15
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_014",
+    "stt": 2,
+    "source": "20221",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Xét tập huấn luyện như sau ghi lại các trường hợp khách hàng có hay không mua máy tính. Mỗi ví dụ huấn luyện được biểu diễn bởi 3 thuộc tính:\n- Age: mức độ tuổi của khách hàng,\n- Income: mức độ thu nhập của khách hàng,\n- Buy a computer: khách hàng mua hay không mua máy tính.\n\n| Age | Income | Buy a computer |\n|---|---|---|\n| Young | Low | No |\n| Young | High | Yes |\n| Medium | Low | Yes |\n| Old | Low | No |\n| Old | High | Yes |\n| Old | High | Yes |\n| Medium | High | Yes |\n| Young | Low | No |\n| Young | High | Yes |\n| Old | Low | No |\n\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Age"
+      },
+      {
+        "id": "B",
+        "text": "Income"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Tập dữ liệu gồm $10$ mẫu: $6$ `Yes`, $4$ `No`. Entropy tổng thể:\n$$H(S) = -\\frac{6}{10}\\log_2\\frac{6}{10} - \\frac{4}{10}\\log_2\\frac{4}{10} \\approx 0.9710$$\n\n- **Xét thuộc tính Age:**\n  - `Young` (4 mẫu: 2 Yes, 2 No) $\\Rightarrow H = 1.0000$\n  - `Medium` (2 mẫu: 2 Yes, 0 No) $\\Rightarrow H = 0.0000$\n  - `Old` (4 mẫu: 2 Yes, 2 No) $\\Rightarrow H = 1.0000$\n  - $H(S \\mid \\text{Age}) = \\frac{4}{10}(1) + \\frac{2}{10}(0) + \\frac{4}{10}(1) = 0.8000 \\Rightarrow IG(\\text{Age}) = 0.9710 - 0.8000 = 0.1710$.\n\n- **Xét thuộc tính Income:**\n  - `Low` (5 mẫu: 1 Yes, 4 No) $\\Rightarrow H = -\\frac{1}{5}\\log_2\\frac{1}{5} - \\frac{4}{5}\\log_2\\frac{4}{5} \\approx 0.7219$\n  - `High` (5 mẫu: 5 Yes, 0 No) $\\Rightarrow H = 0.0000$\n  - $H(S \\mid \\text{Income}) = \\frac{5}{10}(0.7219) + \\frac{5}{10}(0) \\approx 0.3610 \\Rightarrow IG(\\text{Income}) = 0.9710 - 0.3610 = 0.6100$.\n\nVì $IG(\\text{Income}) > IG(\\text{Age})$, thuộc tính được chọn làm nút gốc là **Income**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      16
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_015",
+    "stt": null,
+    "source": "20221",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào sau đây SAI về thuật toán K-means",
+    "options": [
+      {
+        "id": "A",
+        "text": "K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện"
+      },
+      {
+        "id": "B",
+        "text": "Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau"
+      },
+      {
+        "id": "C",
+        "text": "Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm"
+      },
+      {
+        "id": "D",
+        "text": "Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm"
+      },
+      {
+        "id": "E",
+        "text": "K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "E"
+    ],
+    "explanation": "Câu hỏi yêu cầu chọn các phát biểu **SAI** về thuật toán K-means:\n- **A (SAI → Chọn):** K-means có hàm mục tiêu/lỗi rõ ràng là tổng bình phương khoảng cách trong cụm (SSE/inertia) và hoàn toàn có thể bị quá khớp (overfitting) khi số cụm $K$ quá lớn (ví dụ $K = N$ cho lỗi huấn luyện bằng $0$).\n- **B (Đúng):** Vì K-means chỉ hội tụ đến cực tiểu địa phương, kết quả và hiệu năng phụ thuộc vào cách khởi tạo tâm cụm ban đầu.\n- **C (Đúng):** Độ đo khoảng cách (Euclidean, Cosine, Manhattan...) ảnh hưởng trực tiếp đến việc gán cụm và hình dạng cụm.\n- **D (Đúng):** Khi tăng số lượng cụm $K$, tổng bình phương khoảng cách từ các điểm tới tâm cụm gần nhất (lỗi huấn luyện) có xu hướng giảm.\n- **E (SAI → Chọn):** Tăng số lượng cụm $K$ làm tăng độ phức tạp mô hình và giảm lỗi huấn luyện, tức tiến về phía *overfitting* chứ không phải *underfitting* (underfitting xảy ra khi $K$ quá nhỏ).\n\nDo đó, các đáp án cần chọn là **A, E**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      17
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_016",
+    "stt": 6,
+    "source": "20221",
+    "topic": "preprocessing",
+    "tag": "dimensionality_reduction",
+    "type": "true_false",
+    "question": "Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Đúng**. Giảm chiều dữ liệu (như PCA, lựa chọn đặc trưng) là bước tiền xử lý phổ biến giúp giảm nhiễu, giảm chi phí tính toán và tránh lời nguyền số chiều trước khi đưa vào cây quyết định, K-means, mạng nơ-ron...",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      18
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_017",
+    "stt": null,
+    "source": "20221",
+    "topic": "svm",
+    "tag": "support_vector",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Số lượng vector hỗ trợ độc lập với $m$"
+      },
+      {
+        "id": "B",
+        "text": "Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng vector hỗ trợ phụ thuộc vào $m$"
+      },
+      {
+        "id": "D",
+        "text": "Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$"
+      },
+      {
+        "id": "E",
+        "text": "Có thể không có vector hỗ trợ"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "Câu hỏi yêu cầu chọn các phát biểu **SAI** khi huấn luyện bộ phân loại SVM tuyến tính trên tập huấn luyện kích thước $m$:\n- **A (SAI → Chọn):** Số lượng vector hỗ trợ không độc lập với $m$; khi kích thước tập huấn luyện $m$ thay đổi, số điểm nằm trên hoặc vi phạm lề có thể thay đổi theo.\n- **B (SAI → Chọn):** Bộ phân loại SVM tuyến tính tối ưu hóa hàm mục tiêu $\\min \\frac{1}{2}\\|\\mathbf{w}\\|^2 + C\\sum_{i=1}^m \\xi_i$ **không thể** phân loại sai toàn bộ tập huấn luyện. Thật vậy, nếu $(\\mathbf{w}, b)$ dự đoán sai mọi mẫu thì $y_i(\\mathbf{w}^T\\mathbf{x}_i + b) < 0 \\Rightarrow \\xi_i > 1$ với mọi $i$, khiến hàm mục tiêu $> Cm$; đảo dấu thành $(-\\mathbf{w}, -b)$ giữ nguyên $\\|\\mathbf{w}\\|^2$ nhưng làm mọi $\\xi_i < 1$, giảm chặt hàm mục tiêu (mâu thuẫn tính tối ưu).\n- **C (Đúng):** Số lượng vector hỗ trợ phụ thuộc vào kích thước $m$ của tập huấn luyện.\n- **D (Đúng):** Trong soft-margin SVM, hằng số phạt $C$ kiểm soát mức phạt vi phạm lề ($0 \\le \\alpha_i \\le C$) nên ảnh hưởng trực tiếp tới số lượng vector hỗ trợ.\n- **E (SAI → Chọn):** Siêu phẳng phân tách tối ưu được xác định qua các vector hỗ trợ với $\\mathbf{w} = \\sum_i \\alpha_i y_i \\mathbf{x}_i$; nếu không có vector hỗ trợ (mọi $\\alpha_i = 0$) thì $\\mathbf{w} = \\mathbf{0}$, không tạo được siêu phẳng phân tách hợp lệ cho bài toán hai lớp.\n\nDo đó, các đáp án cần chọn là **A, B, E**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      20
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_018",
+    "stt": 3,
+    "source": "20221",
+    "topic": "neural_network",
+    "tag": "ann_architecture",
+    "type": "true_false",
+    "question": "Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Phát biểu là **Sai** (**B**). Một mạng nơ-ron **một tầng** sử dụng hàm kích hoạt tuyến tính (ví dụ mạng Adaline / nơ-ron tuyến tính $f(\\mathbf{x}; \\mathbf{w}, b) = \\mathbf{w}^T \\mathbf{x} + b$) biểu diễn hàm **tuyến tính** theo cả đầu vào $\\mathbf{x}$ lẫn bộ tham số $(\\mathbf{w}, b)$, không phải hàm phi tuyến.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      21,
+      32
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_019",
+    "stt": 38,
+    "source": "20221",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Giải thuật học cây quyết định ID3 ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "có thể dùng cho bài toán hồi quy"
+      },
+      {
+        "id": "B",
+        "text": "có thể dùng cho bài toán phân loại"
+      },
+      {
+        "id": "C",
+        "text": "có thể dùng cho cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "D",
+        "text": "không thể dùng cho bài toán phân loại cũng như bài toán hồi quy"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Thuật toán **ID3** sử dụng Entropy và Information Gain trên nhãn lớp rời rạc, nên **chỉ dùng cho bài toán phân loại** (không dùng cho hồi quy như CART).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      22
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_020",
+    "stt": 35,
+    "source": "20221",
+    "topic": "preprocessing",
+    "tag": "data_discretization",
+    "type": "single_choice",
+    "question": "Rời rạc hoá dữ liệu (Data discretization) là",
+    "options": [
+      {
+        "id": "A",
+        "text": "chuyển đổi từ liên tục thành rời rạc"
+      },
+      {
+        "id": "B",
+        "text": "chuyển đổi dữ liệu từ rời rạc thành liên tục"
+      },
+      {
+        "id": "C",
+        "text": "tìm ngoại lai (outliers)"
+      },
+      {
+        "id": "D",
+        "text": "mở rộng dữ liệu (scale up data)"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Rời rạc hóa dữ liệu (Data discretization)** là kỹ thuật tiền xử lý chuyển đổi miền giá trị của thuộc tính **từ liên tục (continuous) sang rời rạc (discrete/khoảng)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      23,
+      24
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_021",
+    "stt": null,
+    "source": "20221",
+    "topic": "knn",
+    "tag": "knn_distance",
+    "type": "single_choice",
+    "question": "Những hàm khoảng cách nào sau đây có thể được dùng trong giải thuật học láng giềng gần nhất đối với các biến (thuộc tính) kiểu định danh?\n1. Hàm khoảng cách Hamming\n2. Hàm khoảng cách Manhattan\n3. Hàm khoảng cách Euclidean",
+    "options": [
+      {
+        "id": "A",
+        "text": "1, 2 và 3"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      },
+      {
+        "id": "E",
+        "text": "1 và 2"
+      },
+      {
+        "id": "F",
+        "text": "2 và 3"
+      },
+      {
+        "id": "G",
+        "text": "1 và 3"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Với thuộc tính kiểu định danh (nominal/categorical), ta chỉ kiểm tra hai giá trị giống hay khác nhau (bằng $0$ nếu giống, $1$ nếu khác) — đó chính là **khoảng cách Hamming** (1). Manhattan (2) và Euclidean (3) dùng cho biến số/liên tục.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      25
+    ],
+    "needs_review": true,
+    "review_note": "Mép phải dòng đầu tiên trong ảnh trang 25 bị cắt nhẹ ('kiểu định dan...'); số thứ tự câu bên trái bị cắt.",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_022",
+    "stt": 33,
+    "source": "20221",
+    "topic": "neural_network",
+    "tag": "perceptron_convergence",
+    "type": "single_choice",
+    "question": "Thuật toán Perceptron sẽ hội tụ",
+    "options": [
+      {
+        "id": "A",
+        "text": "luôn luôn hội tụ"
+      },
+      {
+        "id": "B",
+        "text": "dù cho dữ liệu không phân tách tuyến tính"
+      },
+      {
+        "id": "C",
+        "text": "nếu dữ liệu phân tách tuyến tính"
+      },
+      {
+        "id": "D",
+        "text": "nếu chúng ta khởi tạo tất cả các tham số mạng bằng 0"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Theo định lý hội tụ Perceptron (Novikoff), thuật toán học Perceptron được đảm bảo hội tụ sau hữu hạn bước **nếu và chỉ nếu tập dữ liệu huấn luyện phân tách tuyến tính (linearly separable)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      26,
+      27
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_023",
+    "stt": 4,
+    "source": "20221",
+    "topic": "preprocessing",
+    "tag": "preprocessing_basics",
+    "type": "single_choice",
+    "question": "Tiền xử lý dữ liệu có thể xem như",
+    "options": [
+      {
+        "id": "A",
+        "text": "là quá trình quyết định định dạng về dữ liệu và thu thập dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "là quá trình biến đổi dữ liệu thô tới một dạng thích hợp để cho bước phân tích"
+      },
+      {
+        "id": "C",
+        "text": "phân tích một số tính chất chính của tập dữ liệu"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Tiền xử lý dữ liệu (Data preprocessing)** gồm các bước làm sạch, chuẩn hóa, xử lý giá trị khuyết, giảm chiều... để chuyển dữ liệu thô sang dạng phù hợp cho thuật toán học máy/khai phá dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      28
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_024",
+    "stt": 19,
+    "source": "20221",
+    "topic": "association_rules",
+    "tag": "support_count",
+    "type": "single_choice",
+    "question": "Trong khai phá luật kết hợp, tổng số hỗ trợ (support count) của tập mục (itemset) A được định nghĩa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ lệ tổng số giao dịch chứa A và tổng số tất cả giao dịch"
+      },
+      {
+        "id": "B",
+        "text": "Tổng số lượng giao dịch chứa A"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ lệ tổng số giao dịch không chứa A và tổng số tất cả giao dịch"
+      },
+      {
+        "id": "D",
+        "text": "Tổng số giao dịch không chứa A"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Support count** ($\\sigma(A)$) là **tổng số lượng giao dịch** chứa tập mục $A$. (Còn tỷ lệ $\\frac{\\sigma(A)}{N}$ mới là độ hỗ trợ **support**).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      31
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_025",
+    "stt": 22,
+    "source": "20221",
+    "topic": "model_assessment",
+    "tag": "confusion_matrix",
+    "type": "single_choice",
+    "question": "Giả sử có ma trận nhầm lẫn dưới đây. Độ chính xác của bộ phân loại là bao nhiêu nếu nó phán đoán một người có mua máy tính hay không?\n\n| | Buy_computer = yes | Buy_computer = no | Total |\n|---|---|---|---|\n| Buy_computer = yes | 6954 | 46 | 7000 |\n| Buy_computer = no | 412 | 2588 | 3000 |\n| Total | 7366 | 2634 | 1000... |",
+    "options": [
+      {
+        "id": "A",
+        "text": "(6954 + 46)/10000"
+      },
+      {
+        "id": "B",
+        "text": "(6954 + 412)/10000"
+      },
+      {
+        "id": "C",
+        "text": "(6954 + 2588)/10000"
+      },
+      {
+        "id": "D",
+        "text": "(46 + 412)/10000"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Độ chính xác (Accuracy) bằng tổng số dự đoán đúng ($TP + TN$) chia cho tổng số mẫu:\n$$\\text{Accuracy} = \\frac{6954 + 2588}{10000}$$",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      33,
+      34
+    ],
+    "needs_review": true,
+    "review_note": "Mép phải cột Total trong ảnh bị cắt nhẹ và phía dưới lựa chọn D có viền tròn nhỏ của khả năng còn một lựa chọn bị cắt khỏi khung ảnh (trang 33, 34).",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_026",
+    "stt": 39,
+    "source": "20221",
+    "topic": "association_rules",
+    "tag": "association_rules_basics",
+    "type": "true_false",
+    "question": "Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Phát biểu là **Sai**. Thuật toán Apriori cổ điển chỉ xét sự xuất hiện (có/không) của các item trong giao dịch nhị phân, không sử dụng thông tin giá tiền của từng item.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      36,
+      37
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_027",
+    "stt": null,
+    "source": "20221",
+    "topic": "svm",
+    "tag": "svm_regularization_c",
+    "type": "single_choice",
+    "question": "Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C \\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến",
+    "options": [
+      {
+        "id": "A",
+        "text": "giảm khả năng overfitting"
+      },
+      {
+        "id": "B",
+        "text": "ít nhạy cảm với ngoại lai (outliers)"
+      },
+      {
+        "id": "C",
+        "text": "lề nhỏ hơn"
+      },
+      {
+        "id": "D",
+        "text": "tăng khả năng overfitting"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Trong hàm mục tiêu của soft-margin SVM $\\|w\\|^2 + C \\sum_i \\xi_i$, tham số $C$ kiểm soát mức phạt đối với các điểm vi phạm lề ($\\xi_i > 0$). Khi **giảm giá trị của $C$**, mô hình ưu tiên giảm $\\|w\\|^2$ để mở rộng lề:\n- **A (Đúng — chọn):** Lề rộng hơn làm tăng mức hiệu chỉnh (regularization), giúp ranh giới quyết định đơn giản hơn và **giảm khả năng overfitting**.\n- **B (Lưu ý):** Về mặt toán học, giảm $C$ (giới hạn $0 \\le \\alpha_i \\le C$ trong bài toán đối ngẫu) cũng làm giảm tác động của các điểm vi phạm lề nên mô hình **ít nhạy cảm hơn với ngoại lai (outliers)**. Vì đề gốc là câu chọn một đáp án (`Select one`), đáp án **A** được chọn theo trọng tâm hiệu chỉnh/overfitting (câu đã được đánh dấu cần kiểm tra lại).\n- **C (Sai):** Giảm $C$ dẫn đến **lề rộng hơn**, không phải lề nhỏ hơn.\n- **D (Sai):** Tăng $C$ mới làm tăng khả năng overfitting; giảm $C$ có tác dụng ngược lại.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      38
+    ],
+    "needs_review": true,
+    "review_note": "Đề gốc dùng chọn một đáp án (Select one), nhưng cả A (giảm khả năng overfitting) và B (ít nhạy cảm với ngoại lai) đều là hệ quả toán học đúng khi giảm C trong soft-margin SVM. Tạm giữ đáp án chính A theo trọng tâm hiệu chỉnh/overfitting.",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_028",
+    "stt": 9,
+    "source": "20221",
+    "topic": "association_rules",
+    "tag": "apriori_complexity",
+    "type": "single_choice",
+    "question": "Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn."
+      },
+      {
+        "id": "B",
+        "text": "Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác."
+      },
+      {
+        "id": "C",
+        "text": "Lý do chính là thời gian tính toán lớn"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Trong thuật toán Apriori, tập ứng viên kích thước 2 ($C_2$) được tạo từ tổ hợp $\\binom{|F_1|}{2}$ của tất cả các 1-itemset thường xuyên mà chưa có bước cắt tỉa sâu như các mức $k \\ge 3$, nên số lượng ứng viên $C_2$ thường rất lớn, gây **tiêu tốn bộ nhớ lớn nhất** (nút thắt cổ chai về không gian lưu trữ).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      39
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20221_029",
+    "stt": 44,
+    "source": "20221",
+    "topic": "svm",
+    "tag": "slack_variable",
+    "type": "multiple_choice",
+    "question": "Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\xi_i$ khác 0",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả các mẫu nằm bên trong lề"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả các mẫu nằm trên siêu phẳng lề"
+      },
+      {
+        "id": "C",
+        "text": "Tất cả các mẫu bị sai lớp"
+      },
+      {
+        "id": "D",
+        "text": "Tất cả các mẫu nằm ngoài lề"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Trong soft-margin SVM, biến bù $\\xi_i = \\max\\big(0, 1 - y_i(\\mathbf{w}^T \\mathbf{x}_i + b)\\big) \\ge 0$ thỏa mãn $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) \\ge 1 - \\xi_i$:\n- **A (Đúng):** Các mẫu nằm bên trong vùng lề (đúng phía hoặc trên siêu phẳng phân tách nhưng chưa vượt qua lề) có $0 \\le y_i(\\mathbf{w}^T \\mathbf{x}_i + b) < 1 \\Rightarrow 0 < \\xi_i \\le 1$, tức $\\xi_i \\neq 0$.\n- **B (Sai):** Các mẫu nằm đúng trên siêu phẳng lề có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) = 1 \\Rightarrow \\xi_i = 0$.\n- **C (Đúng):** Các mẫu bị phân loại sai lớp có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) < 0 \\Rightarrow \\xi_i > 1 > 0$, tức $\\xi_i \\neq 0$.\n- **D (Sai):** Các mẫu nằm ngoài lề (ở phía đúng lớp) có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) > 1 \\Rightarrow \\xi_i = 0$.\n\nDo đó, các đáp án đúng là **A, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      40
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  }
+]

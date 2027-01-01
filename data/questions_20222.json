@@ -1,0 +1,1654 @@
+[
+  {
+    "id": "ML_20222_001",
+    "stt": 1,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "overfitting",
+    "type": "single_choice",
+    "question": "Hãy chọn phát biểu phù hợp nhất về quá khớp (overfitting)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một hàm được gọi là bị quá khớp (overfit) so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên dữ liệu đã biết, nhưng dự đoán chính xác hơn trên dữ liệu chưa thấy"
+      },
+      {
+        "id": "B",
+        "text": "Một hàm được gọi là bị quá khớp (overfit) so với hàm khác nếu nó kém chính xác hơn trong cả việc xấp xỉ dữ liệu đã biết và dự đoán dữ liệu chưa thấy"
+      },
+      {
+        "id": "C",
+        "text": "Một hàm được gọi là bị quá khớp (overfit) so với hàm khác nếu nó xấp xỉ chính xác hơn trên dữ liệu đã biết, nhưng dự đoán kém chính xác hơn trên dữ liệu chưa thấy"
+      },
+      {
+        "id": "D",
+        "text": "Tất cả các phát biểu trên đều sai"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Quá khớp (Overfitting)** là khi mô hình khớp tốt hơn trên dữ liệu huấn luyện (dữ liệu đã biết) nhưng lại dự đoán kém hơn trên dữ liệu kiểm thử (dữ liệu chưa thấy).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_002",
+    "stt": 2,
+    "source": "20222",
+    "topic": "introduction",
+    "tag": "supervised_unsupervised",
+    "type": "single_choice",
+    "question": "Sự khác nhau giữa học có giám sát (supervised learning) và học không giám sát (unsupervised learning) nằm ở đâu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ở cách chúng ta huấn luyện một mô hình, học có giám sát nghĩa là chúng ta phải cung cấp các bước chi tiết để máy có thể học"
+      },
+      {
+        "id": "B",
+        "text": "Ở tập dữ liệu huấn luyện, trong đó học có giám sát thường yêu cầu có nhãn/đầu ra cho giai đoạn huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Ở mục tiêu của thuật toán, học không giám sát thường không thực hiện dự đoán"
+      },
+      {
+        "id": "D",
+        "text": "Ở kiểu đầu ra, thường là một số thực trong học có giám sát"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Khác biệt cơ bản nhất nằm ở dữ liệu huấn luyện: **học có giám sát yêu cầu có nhãn/đầu ra** đi kèm mỗi mẫu huấn luyện, trong khi học không giám sát thì không.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_003",
+    "stt": 3,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "underfitting",
+    "type": "single_choice",
+    "question": "Hãy chọn phát biểu phù hợp nhất về kém khớp (underfitting)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một thuật toán học được gọi là bị kém khớp (underfit) so với thuật toán khác nếu nó kém chính xác hơn trong ... [bị cắt ở cuối trang 1]"
+      },
+      {
+        "id": "B",
+        "text": "[Phần đầu lựa chọn bị che ở đầu trang 2] ...xấp xỉ dữ liệu đã biết, nhưng dự đoán kém chính xác hơn trên dữ liệu chưa thấy"
+      }
+    ],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1,
+      2
+    ],
+    "needs_review": true,
+    "review_note": "Không thể giải tự động do lựa chọn A bị cắt và các lựa chọn ở giữa bị thanh đếm giờ che khuất trong PDF 20222.",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20222_004",
+    "stt": 4,
+    "source": "20222",
+    "topic": "data_mining",
+    "tag": "knowledge_discovery",
+    "type": "single_choice",
+    "question": "Khám phá tri thức (Knowledge discovery) là ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "quá trình tạo ra tri thức từ một tập dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "quá trình nhóm các đối tượng sao cho các đối tượng trong cùng một nhóm giống nhau hơn so với các đối tượng ở các nhóm khác"
+      },
+      {
+        "id": "C",
+        "text": "quá trình chuyển đổi dữ liệu từ một định dạng (hoặc cấu trúc) sang một loại định dạng (hoặc cấu trúc) khác"
+      },
+      {
+        "id": "D",
+        "text": "quá trình tìm trong một tập dữ liệu các điểm dữ liệu không có giá trị cho các biến đầu vào"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Khám phá tri thức (Knowledge Discovery in Databases - KDD)** là quy trình tổng thể tạo ra tri thức mới, hữu ích và có thể hiểu được từ một tập dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_005",
+    "stt": 5,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "outlier_detection",
+    "type": "multiple_choice",
+    "question": "Phương pháp nào sau đây là giải pháp để làm sạch dữ liệu nhiễu (noise data)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chia giỏ (Binning)"
+      },
+      {
+        "id": "B",
+        "text": "Phát hiện ngoại lai (Outlier detection)"
+      },
+      {
+        "id": "C",
+        "text": "Chuẩn hóa (Normalization)"
+      },
+      {
+        "id": "D",
+        "text": "Tổng hợp dữ liệu (Aggregation)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "- **A (Đúng):** Chia giỏ (Binning) làm mịn dữ liệu nhiễu bằng giá trị trung bình/trung vị/biên của từng giỏ.\n- **B (Đúng):** Phát hiện ngoại lai (Outlier detection) giúp nhận diện và xử lý các điểm nhiễu bất thường.\n- **C (Sai):** Chuẩn hóa chỉ đưa dữ liệu về cùng thang đo, không làm sạch nhiễu.\n- **D (Sai):** Tổng hợp dữ liệu (Aggregation) dùng để gom/rút gọn dữ liệu theo mức cao hơn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_006",
+    "stt": 6,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "data_discretization",
+    "type": "single_choice",
+    "question": "Rời rạc hóa dữ liệu (Data discretization) là",
+    "options": [
+      {
+        "id": "A",
+        "text": "chuyển đổi các thuộc tính rời rạc sang thuộc tính liên tục"
+      },
+      {
+        "id": "B",
+        "text": "tìm các điểm ngoại lai (outliers)"
+      },
+      {
+        "id": "C",
+        "text": "chuyển đổi các thuộc tính liên tục sang thuộc tính rời rạc"
+      },
+      {
+        "id": "D",
+        "text": "mở rộng quy mô dữ liệu (scale up data)"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Rời rạc hóa dữ liệu (Data discretization)** biến đổi thuộc tính có giá trị liên tục thành các khoảng/giá trị rời rạc.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_007",
+    "stt": 7,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "preprocessing_basics",
+    "type": "single_choice",
+    "question": "Tiền xử lý dữ liệu (Data preprocessing) có thể đề cập đến",
+    "options": [
+      {
+        "id": "A",
+        "text": "quyết định định dạng dữ liệu rồi sau đó thu thập dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "quá trình biến đổi một tập dữ liệu thô sang dạng phù hợp cho việc phân tích"
+      },
+      {
+        "id": "C",
+        "text": "phân tích một số tính chất chính của tập dữ liệu"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Tiền xử lý dữ liệu** là quá trình làm sạch, biến đổi dữ liệu thô thành dạng chuẩn và phù hợp cho các thuật toán phân tích, học máy.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_008",
+    "stt": 8,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "descriptive_statistics",
+    "type": "single_choice",
+    "question": "Khái niệm \"mode\" (yếu vị) có nghĩa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Độ biến thiên (Variation)"
+      },
+      {
+        "id": "B",
+        "text": "Giá trị lặp lại nhiều nhất"
+      },
+      {
+        "id": "C",
+        "text": "Giá trị nằm ở giữa"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị trung bình"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Mode (yếu vị)** là giá trị xuất hiện thường xuyên nhất (lặp lại nhiều nhất) trong tập dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_009",
+    "stt": 9,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "normalization",
+    "type": "single_choice",
+    "question": "Chuẩn hóa (Normalization) là quá trình",
+    "options": [
+      {
+        "id": "A",
+        "text": "thay thế các giá trị khuyết (missing values)"
+      },
+      {
+        "id": "B",
+        "text": "loại bỏ các điểm ngoại lai (outliers)"
+      },
+      {
+        "id": "C",
+        "text": "biến đổi dữ liệu từ một không gian vector này sang một không gian vector khác"
+      },
+      {
+        "id": "D",
+        "text": "biến đổi dữ liệu để rơi vào một khoảng giá trị chung"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "**Chuẩn hóa (Normalization)** đưa giá trị của các thuộc tính số về một miền giá trị chung (ví dụ $[0, 1]$ hoặc $[-1, 1]$).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_010",
+    "stt": 10,
+    "source": "20222",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "single_choice",
+    "question": "Vai trò của hàm lỗi/mất mát (loss/error function) trong học máy là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không có vai trò gì trong quá trình học máy"
+      },
+      {
+        "id": "B",
+        "text": "Để đo lường lỗi theo một nghĩa nào đó và thường đóng vai trò là hàm mục tiêu khi huấn luyện một mô hình"
+      },
+      {
+        "id": "C",
+        "text": "Để đo lường lỗi/mất mát khi đưa ra dự đoán trong tương lai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Hàm mất mát (Loss function)** đo lường mức độ sai lệch của dự đoán so với giá trị thực trên tập huấn luyện và đóng vai trò là hàm mục tiêu để thuật toán tối ưu cực tiểu hóa khi học.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_011",
+    "stt": 11,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "model_selection",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đánh giá mô hình (model assessment) và lựa chọn mô hình (model selection) trong học máy là độc lập với nhau"
+      },
+      {
+        "id": "B",
+        "text": "Lựa chọn mô hình là một bước bắt buộc khi so sánh các mô hình/phương pháp học máy khác nhau"
+      },
+      {
+        "id": "C",
+        "text": "Đánh giá mô hình thường yêu cầu lựa chọn mô hình như một bước bên trong"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **SAI**:\n- **A (SAI → Chọn):** Đánh giá mô hình (model assessment) và lựa chọn mô hình (model selection) không độc lập với nhau mà liên hệ chặt chẽ trong quy trình huấn luyện – kiểm thử (ví dụ chia train/validation/test hoặc nested cross-validation).\n- **B (Đúng):** Khi so sánh nhiều mô hình/phương pháp khác nhau, ta bắt buộc thực hiện lựa chọn mô hình (model selection) để chọn mô hình/siêu tham số tốt nhất.\n- **C (Đúng):** Để đánh giá đúng khả năng tổng quát hóa của một phương pháp, quá trình đánh giá mô hình thường chứa bước lựa chọn mô hình ở bên trong.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_012",
+    "stt": 12,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Nhược điểm nào của phương pháp Hold-out có thể được khắc phục bằng lấy mẫu phân tầng (stratified sampling) khi đánh giá?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do kích thước tập dữ liệu nhỏ"
+      },
+      {
+        "id": "B",
+        "text": "Ảnh hưởng xấu của sự mất cân bằng giữa các lớp"
+      },
+      {
+        "id": "C",
+        "text": "Ảnh hưởng xấu của thời gian đánh giá"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Lấy mẫu phân tầng (Stratified sampling)** giữ nguyên tỷ lệ các lớp trong tập huấn luyện và kiểm thử, khắc phục nhược điểm của Hold-out thông thường khi dữ liệu bị mất cân bằng lớp.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_013",
+    "stt": 13,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không, nó là một chiến lược để đánh giá và lựa chọn mô hình"
+      },
+      {
+        "id": "B",
+        "text": "Đúng, tất nhiên rồi"
+      },
+      {
+        "id": "C",
+        "text": "Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Hold-out** là kỹ thuật phân chia dữ liệu để **đánh giá và lựa chọn mô hình**, không phải bước tiền xử lý hay huấn luyện.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_014",
+    "stt": 14,
+    "source": "20222",
+    "topic": "model_assessment",
+    "tag": "class_imbalance",
+    "type": "multiple_choice",
+    "question": "Công việc của bạn yêu cầu xây dựng một bộ phân loại có thể phân loại một email cho trước là thư rác (spam) hay thư thường. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu mất cân bằng nghiêm trọng, trong đó 99.9% email là thư rác. Bạn nên sử dụng độ đo nào để đánh giá hiệu năng của bộ phân loại?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Độ chính xác (Accuracy)"
+      },
+      {
+        "id": "B",
+        "text": "Độ chuẩn xác (Precision) cho từng lớp"
+      }
+    ],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4,
+      5
+    ],
+    "needs_review": true,
+    "review_note": "Không thể giải đầy đủ vì các lựa chọn C, D (nhiều khả năng chứa Recall cho từng lớp) bị thanh đếm giờ che khuất trong PDF 20222.",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20222_015",
+    "stt": 15,
+    "source": "20222",
+    "topic": "linear_regression",
+    "tag": "ridge_regression",
+    "type": "single_choice",
+    "question": "Phương pháp bình phương tối thiểu thông thường (OLS) học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập dữ liệu kích thước $M$ bằng cách cực tiểu hóa hàm lỗi $L = \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$. Xét hàm lỗi có hiệu chỉnh $L_\\lambda = \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|\\mathbf{w}\\|_2^2$, trong đó $\\lambda$ là một hằng số không âm. Phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lambda$ có thể bảo toàn độ tốt của nghiệm OLS"
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda$ có thể giúp giảm quá khớp (overfitting)"
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda$ đóng vai trò trung tâm đối với khả năng tổng quát hóa của $f(x)$"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **SAI**:\n- **A (SAI):** Thêm đại lượng hiệu chỉnh $\\lambda \\|\\mathbf{w}\\|_2^2$ với $\\lambda > 0$ làm nghiệm bị chệch (shrinkage) khỏi nghiệm OLS tối ưu trên tập huấn luyện, nên không bảo toàn nghiệm OLS (chỉ khi $\\lambda = 0$ mới trùng OLS).\n- **B, C (Đúng):** $\\lambda$ giúp giảm overfitting và kiểm soát khả năng tổng quát hóa của mô hình.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_016",
+    "stt": 16,
+    "source": "20222",
+    "topic": "linear_regression",
+    "tag": "linear_regression_basics",
+    "type": "single_choice",
+    "question": "Mô hình hồi quy sau đây thuộc loại mô hình nào?\n$f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mô hình phi tuyến"
+      },
+      {
+        "id": "B",
+        "text": "Mô hình phi tham số"
+      },
+      {
+        "id": "C",
+        "text": "Mô hình tuyến tính"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ là hàm tuyến tính theo các tham số và biến đầu vào, thuộc lớp **mô hình tuyến tính**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_017",
+    "stt": 17,
+    "source": "20222",
+    "topic": "linear_regression",
+    "tag": "ols",
+    "type": "true_false",
+    "question": "Phương pháp hồi quy tuyến tính bình phương tối thiểu chỉ có thể áp dụng trong những trường hợp đường hồi quy ước lượng có hệ số góc/độ lệch (slope/bias) dương.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không"
+      },
+      {
+        "id": "B",
+        "text": "Có"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Không (Sai)**. Hồi quy tuyến tính bình phương tối thiểu (OLS) áp dụng cho mọi giá trị hệ số góc/hệ số hồi quy (dương, âm hoặc bằng 0).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_018",
+    "stt": 18,
+    "source": "20222",
+    "topic": "introduction",
+    "tag": "hypothesis_space",
+    "type": "single_choice",
+    "question": "[Nội dung câu hỏi #4193c1 bị thanh đếm giờ đầu trang 6 che khuất]",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chúng là một"
+      },
+      {
+        "id": "B",
+        "text": "Chúng giao nhau"
+      },
+      {
+        "id": "C",
+        "text": "Không phù hợp khi nói chúng giao nhau hay không giao nhau"
+      },
+      {
+        "id": "D",
+        "text": "Chúng không giao nhau"
+      }
+    ],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5,
+      6
+    ],
+    "needs_review": true,
+    "review_note": "Không thể giải tự động do toàn bộ đề bài của câu #4193c1 bị thanh đếm giờ che khuất trong PDF 20222.",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20222_019",
+    "stt": 19,
+    "source": "20222",
+    "topic": "knn",
+    "tag": "knn_parameter_k",
+    "type": "multiple_choice",
+    "question": "Điều gì có thể xảy ra khi chúng ta sử dụng một số lượng cực kỳ lớn các láng giềng gần nhất để dự đoán trong k-NN?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kết quả dự đoán sẽ có xu hướng trở nên hiển nhiên (trivial)"
+      },
+      {
+        "id": "B",
+        "text": "Kết quả dự đoán sẽ có xu hướng chính xác hơn"
+      },
+      {
+        "id": "C",
+        "text": "k-NN sẽ có xu hướng bị kém khớp (underfitting)"
+      },
+      {
+        "id": "D",
+        "text": "k-NN sẽ có xu hướng bị quá khớp (overfitting)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Khi $k$ cực kỳ lớn (gần bằng $N$):\n- **A (Đúng):** Mô hình hầu như chỉ dự đoán theo lớp đa số toàn cục (trivial).\n- **C (Đúng):** Ranh giới phân tách quá đơn giản, gây **kém khớp (underfitting)**.\n- Loại B và D.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_020",
+    "stt": 20,
+    "source": "20222",
+    "topic": "knn",
+    "tag": "knn_basics",
+    "type": "single_choice",
+    "question": "Lựa chọn nào sau đây là ĐÚNG về thuật toán học dựa trên láng giềng gần nhất (k-NN)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nó có thể được sử dụng cho cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "B",
+        "text": "Nó chỉ có thể được sử dụng cho bài toán hồi quy"
+      },
+      {
+        "id": "C",
+        "text": "Nó chỉ có thể được sử dụng cho bài toán phân loại"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**k-NN** có thể dùng cho cả **phân loại** (bỏ phiếu đa số nhãn của $k$ láng giềng) và **hồi quy** (tính trung bình giá trị mục tiêu của $k$ láng giềng).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_021",
+    "stt": 21,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "distance_calculation",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là ĐÚNG đối với hàm khoảng cách Manhattan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nó có thể được sử dụng cho các biến liên tục"
+      },
+      {
+        "id": "B",
+        "text": "Nó có thể được sử dụng cho các biến định danh"
+      },
+      {
+        "id": "C",
+        "text": "Nó không thể được sử dụng cho cả biến liên tục lẫn biến định danh"
+      },
+      {
+        "id": "D",
+        "text": "Nó có thể được sử dụng cho cả biến liên tục và biến định danh"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Khoảng cách Manhattan ($L_1$) chỉ áp dụng cho **các biến số/liên tục**, không dùng cho biến định danh (nominal).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_022",
+    "stt": 22,
+    "source": "20222",
+    "topic": "preprocessing",
+    "tag": "distance_calculation",
+    "type": "single_choice",
+    "question": "Giá trị nào sau đây là khoảng cách Euclidean giữa hai điểm dữ liệu $X(1,7)$ và $Y(4,3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      },
+      {
+        "id": "E",
+        "text": "5"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "Khoảng cách Euclid giữa $X(1, 7)$ và $Y(4, 3)$ là:\n$$d(X, Y) = \\sqrt{(4 - 1)^2 + (3 - 7)^2} = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$$",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_023",
+    "stt": 23,
+    "source": "20222",
+    "topic": "knn",
+    "tag": "knn_parameter_k",
+    "type": "single_choice",
+    "question": "Những phát biểu nào sau đây là ĐÚNG về thuật toán học dựa trên láng giềng gần nhất (k-NN)?\nA. Trong trường hợp giá trị $k$ rất lớn, nó có thể bao gồm các điểm dữ liệu từ các lớp khác vào trong vùng láng giềng.\nB. Trong trường hợp giá trị $k$ quá nhỏ, nó rất nhạy cảm với nhiễu.",
+    "options": [
+      {
+        "id": "A",
+        "text": "A và B"
+      },
+      {
+        "id": "B",
+        "text": "A"
+      },
+      {
+        "id": "C",
+        "text": "Không phải A cũng không phải B"
+      },
+      {
+        "id": "D",
+        "text": "B"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Đánh giá hai phát biểu trong đề bài:\n- **Phát biểu A (Đúng):** Khi $k$ rất lớn, vùng láng giềng mở rộng và rất dễ bao gồm cả các điểm thuộc lớp khác.\n- **Phát biểu B (Đúng):** Khi $k$ quá nhỏ (ví dụ $k = 1$), dự đoán bị chi phối bởi từng điểm đơn lẻ nên rất nhạy cảm với nhiễu.\n\nVì cả hai phát biểu **A và B** đều đúng nên chọn đáp án **A**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_024",
+    "stt": 24,
+    "source": "20222",
+    "topic": "knn",
+    "tag": "knn_prediction",
+    "type": "single_choice",
+    "question": "[Phần câu dẫn phía trên bảng bị thanh đếm giờ đầu trang 8 che khuất]\n\n| $x_1$ | $x_2$ | Class |\n|---|---|---|\n| -1 | 1 | $c_2$ |\n| 0 | 1 | $c_1$ |\n| 0 | 2 | $c_2$ |\n| 1 | -1 | $c_2$ |\n| 1 | 0 | $c_1$ |\n| 1 | 2 | $c_1$ |\n| 2 | 2 | $c_2$ |\n| 2 | 3 | $c_1$ |\n\nSử dụng thuật toán học dựa trên láng giềng gần nhất (k-NN), khoảng cách Euclidean và 7 láng giềng gần nhất, điểm dữ liệu $(x_1 = 1, x_2 = 1)$ thuộc về lớp nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$c_2$"
+      },
+      {
+        "id": "B",
+        "text": "Không xác định"
+      },
+      {
+        "id": "C",
+        "text": "$c_1$"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Tính khoảng cách Euclid từ $(1, 1)$ đến 8 điểm trong bảng: 3 điểm gần nhất ($d=1$) là $c_1$, 2 điểm tiếp theo ($d=\\sqrt{2}$) là $c_2$, 2 điểm tiếp theo ($d=2$) là $c_2$, điểm xa nhất ($d=\\sqrt{5}$) là $c_1$. Trong 7 láng giềng gần nhất có 3 điểm $c_1$ và 4 điểm $c_2$ $\\Rightarrow$ dự đoán lớp **$c_2$**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7,
+      8
+    ],
+    "needs_review": true,
+    "review_note": "Câu dẫn giới thiệu ngay phía trên bảng dữ liệu của câu #b9aede bị thanh đếm giờ đầu trang 8 che khuất; bảng dữ liệu, câu hỏi chính và 3 lựa chọn đều đầy đủ.",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_025",
+    "stt": 25,
+    "source": "20222",
+    "topic": "probabilistic_model",
+    "tag": "mle",
+    "type": "multiple_choice",
+    "question": "Ước lượng hợp lý cực đại (Maximum Likelihood Estimation) có thể được sử dụng để",
+    "options": [
+      {
+        "id": "A",
+        "text": "thực hiện suy diễn/dự đoán cho một ví dụ/quan sát mới"
+      },
+      {
+        "id": "B",
+        "text": "khám phá tri thức trong một mô hình đã học"
+      },
+      {
+        "id": "C",
+        "text": "ước lượng độ hợp lý cực đại của một mô hình"
+      },
+      {
+        "id": "D",
+        "text": "học một mô hình từ một tập dữ liệu huấn luyện cho trước"
+      },
+      {
+        "id": "E",
+        "text": "suy diễn tính đúng đắn của một mô hình cho trước"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Trong mô hình xác suất, **Ước lượng hợp lý cực đại (MLE)** được sử dụng cho hai bài toán cốt lõi:\n- **A (Đúng):** Thực hiện suy diễn/dự đoán cho một ví dụ/quan sát mới $\\mathbf{x}$ (ví dụ quy tắc quyết định hợp lý cực đại $y^* = \\arg\\max_y P(\\mathbf{x} \\mid y, \\theta)$ hoặc suy diễn biến ẩn $z^* = \\arg\\max_z P(\\mathbf{x} \\mid z, \\theta)$).\n- **B (Sai):** MLE là phương pháp ước lượng tham số và suy diễn, không phải công cụ khám phá tri thức trong mô hình đã học.\n- **C (Sai):** Phát biểu gây nhiễu về câu chữ — MLE tìm *tham số/giả thuyết* tối đa hóa hàm hợp lý $P(D \\mid \\theta)$ của dữ liệu quan sát, chứ không phải \"ước lượng độ hợp lý cực đại của một mô hình\".\n- **D (Đúng):** Học tham số mô hình từ tập dữ liệu huấn luyện $D$ bằng cách tìm $\\theta^* = \\arg\\max_\\theta P(D \\mid \\theta)$.\n- **E (Sai):** Đánh giá tính đúng đắn của mô hình là nhiệm vụ đánh giá mô hình (model assessment), không phải MLE.\n\nDo đó, các đáp án đúng là **A, D**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_026",
+    "stt": 26,
+    "source": "20222",
+    "topic": "probabilistic_model",
+    "tag": "prior_posterior",
+    "type": "single_choice",
+    "question": "Xác suất hậu nghiệm (Posterior probability) có thể đề cập đến",
+    "options": [
+      {
+        "id": "A",
+        "text": "tri thức của mô hình"
+      },
+      {
+        "id": "B",
+        "text": "xác suất của một quan sát khi biết trước một mô hình/giả thuyết"
+      },
+      {
+        "id": "C",
+        "text": "xác suất của một mô hình/giả thuyết khi biết trước dữ liệu quan sát được"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Xác suất hậu nghiệm (Posterior probability)** là $P(\\text{mô hình} \\mid \\text{dữ liệu})$, tức xác suất của mô hình/giả thuyết sau khi biết trước dữ liệu quan sát.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_027",
+    "stt": 27,
+    "source": "20222",
+    "topic": "probabilistic_model",
+    "tag": "map",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào là SAI về ước lượng hậu nghiệm cực đại (Maximum A Posteriori - MAP)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MAP không cần biết bất kỳ tri thức nào về các tham số của một mô hình"
+      },
+      {
+        "id": "B",
+        "text": "MAP cần biết một số tri thức về các tham số của một mô hình"
+      },
+      {
+        "id": "C",
+        "text": "MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu huấn luyện"
+      },
+      {
+        "id": "D",
+        "text": "MAP có thể được sử dụng để học một mô hình từ một tập dữ liệu huấn luyện"
+      },
+      {
+        "id": "E",
+        "text": "MAP có thể thực hiện suy diễn hoặc dự đoán cho các ví dụ mới"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Câu hỏi yêu cầu chọn các phát biểu **SAI** về ước lượng hậu nghiệm cực đại (MAP):\n- **A (SAI → Chọn):** Trái với MLE, MAP cần có phân bố tiền nghiệm (prior) $P(\\theta)$, tức cần biết một số tri thức/giả định về các tham số của mô hình.\n- **B (Đúng):** MAP sử dụng phân bố tiền nghiệm nên cần một số tri thức ban đầu về tham số.\n- **C (SAI → Chọn):** MAP chỉ tìm **ước lượng điểm** (mode của phân bố hậu nghiệm), không ước lượng toàn bộ phân bố hậu nghiệm đầy đủ (đó là suy diễn Bayes đầy đủ).\n- **D (Đúng):** MAP được sử dụng để học tham số mô hình từ tập huấn luyện: $\\theta^* = \\arg\\max_\\theta P(\\theta \\mid D)$.\n- **E (Đúng):** MAP có thể trực tiếp thực hiện suy diễn hoặc dự đoán cho các ví dụ mới $\\mathbf{x}$ bằng cách cực đại hóa xác suất hậu nghiệm $y^* = \\arg\\max_y P(y \\mid \\mathbf{x}) = \\arg\\max_y P(\\mathbf{x} \\mid y)P(y)$.\n\nDo đó, các đáp án cần chọn là **A, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_028",
+    "stt": 28,
+    "source": "20222",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Thuật toán học cây quyết định ID3 có thể được sử dụng cho ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "bài toán hồi quy"
+      },
+      {
+        "id": "B",
+        "text": "cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "C",
+        "text": "không dùng cho cả bài toán phân loại lẫn bài toán hồi quy"
+      },
+      {
+        "id": "D",
+        "text": "bài toán phân loại"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Thuật toán **ID3** dùng Entropy và Information Gain trên nhãn rời rạc nên chỉ dùng cho **bài toán phân loại**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_029",
+    "stt": 29,
+    "source": "20222",
+    "topic": "decision_tree",
+    "tag": "decision_tree_basics",
+    "type": "single_choice",
+    "question": "Cây quyết định (Decision tree) là một thuật toán ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "học có giám sát"
+      },
+      {
+        "id": "B",
+        "text": "vừa là học có giám sát vừa là học không giám sát"
+      },
+      {
+        "id": "C",
+        "text": "không phải là học có giám sát cũng không phải là học không giám sát"
+      },
+      {
+        "id": "D",
+        "text": "học không giám sát"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Cây quyết định là thuật toán **học có giám sát** vì cần nhãn/đầu ra mục tiêu trong tập huấn luyện.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_030",
+    "stt": 30,
+    "source": "20222",
+    "topic": "decision_tree",
+    "tag": "decision_tree_prediction",
+    "type": "single_choice",
+    "question": "Với một cây quyết định đã học, nhãn lớp của một ví dụ kiểm thử được xác định bằng cách ... trong cây.",
+    "options": [
+      {
+        "id": "A",
+        "text": "đi theo một đường đi duy nhất"
+      },
+      {
+        "id": "B",
+        "text": "đi theo đường đi có độ sâu nhỏ nhất"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Dù một số lựa chọn sau B bị che, lựa chọn **A (đi theo một đường đi duy nhất)** là định nghĩa chính xác cách cây quyết định phân loại một mẫu kiểm thử từ gốc đến lá.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9,
+      10
+    ],
+    "needs_review": true,
+    "review_note": "Các lựa chọn tiếp theo (sau lựa chọn B) của câu #27df10 bị thanh đếm giờ đầu trang 10 che khuất trong file PDF.",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_031",
+    "stt": 31,
+    "source": "20222",
+    "topic": "decision_tree",
+    "tag": "tree_pruning",
+    "type": "multiple_choice",
+    "question": "Vấn đề quá khớp (Overfitting) trong cây quyết định có thể được xử lý bằng cách ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giảm số lượng các thuộc tính đầu vào"
+      },
+      {
+        "id": "B",
+        "text": "Giảm số lượng các ví dụ huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Ngừng sớm quá trình phát triển cây quyết định"
+      },
+      {
+        "id": "D",
+        "text": "Chuyển đổi sang một tập các luật và tiến hành cắt tỉa các luật đó"
+      },
+      {
+        "id": "E",
+        "text": "Phát triển một cây hoàn chỉnh (đầy đủ)"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "Để chống quá khớp trên cây quyết định, ta sử dụng **ngừng sớm (pre-pruning)** (**C**) hoặc **hậu cắt tỉa** (tỉa cây hoặc chuyển thành luật rồi tỉa luật — **D**). Phát triển cây đầy đủ (**E**) làm tăng overfitting; giảm tùy tiện thuộc tính/mẫu (**A, B**) không phải cách xử lý chuẩn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_032",
+    "stt": 32,
+    "source": "20222",
+    "topic": "decision_tree",
+    "tag": "tree_pruning",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là ĐÚNG về cây quyết định?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chúng chỉ có thể được sử dụng cho bài toán hồi quy."
+      },
+      {
+        "id": "B",
+        "text": "Việc cắt tỉa (pruning) thường đạt độ chính xác kiểm thử tốt hơn so với việc dừng sớm."
+      },
+      {
+        "id": "C",
+        "text": "Tất cả các mẫu dữ liệu trong mỗi nút lá phải thuộc cùng một lớp."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "- **A (Sai):** Cây quyết định dùng cho cả phân loại và hồi quy.\n- **B (Đúng):** Hậu cắt tỉa (post-pruning) xét toàn cảnh cây đã mọc đầy đủ rồi mới tỉa nhánh kém hiệu quả, tránh lỗi \"tầm nhìn gần\" của dừng sớm nên thường đạt độ chính xác kiểm thử tốt hơn.\n- **C (Sai):** Nút lá có thể chứa nhiều lớp khi dùng dừng sớm/cắt tỉa hoặc có nhiễu (dự đoán theo đa số).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_033",
+    "stt": 33,
+    "source": "20222",
+    "topic": "neural_network",
+    "tag": "ann_architecture",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào sau đây là ĐÚNG về mạng nơ-ron (neural networks)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tối ưu hóa một hàm mục tiêu tuyến tính"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ có thể được huấn luyện bằng phương pháp hạ gradient ngẫu nhiên (stochastic gradient descent)"
+      },
+      {
+        "id": "C",
+        "text": "Có thể sử dụng kết hợp nhiều hàm kích hoạt khác nhau"
+      },
+      {
+        "id": "D",
+        "text": "Có thể hoạt động tốt ngay cả khi số lượng tham số/trọng số lớn hơn rất nhiều so với số lượng điểm dữ liệu"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "- **A (Sai):** Hàm mục tiêu của mạng nơ-ron nhiều tầng thường là hàm phi tuyến, không lồi theo trọng số.\n- **B (Sai):** Có thể huấn luyện bằng Batch GD, Mini-batch GD, Adam, RMSProp, L-BFGS...\n- **C (Đúng):** Các tầng khác nhau có thể dùng các hàm kích hoạt khác nhau (ví dụ ReLU ở tầng ẩn, Softmax/Sigmoid ở tầng ra).\n- **D (Đúng):** Mạng nơ-ron hiện đại (over-parameterized) với kỹ thuật regularization/SGD thường tổng quát hóa tốt ngay cả khi số tham số lớn hơn số mẫu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_034",
+    "stt": 34,
+    "source": "20222",
+    "topic": "other",
+    "tag": "other",
+    "type": "unknown",
+    "question": "[Toàn bộ nội dung câu hỏi #c42a8e và các lựa chọn bị thanh đếm giờ đầu trang 11 che khuất]",
+    "options": [],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10,
+      11
+    ],
+    "needs_review": true,
+    "review_note": "Toàn bộ nội dung câu hỏi và lựa chọn bị thanh đếm giờ che khuất hoàn toàn trong PDF 20222.",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20222_035",
+    "stt": 35,
+    "source": "20222",
+    "topic": "neural_network",
+    "tag": "activation_function",
+    "type": "single_choice",
+    "question": "Hàm kích hoạt (activation function) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nó tính toán đầu ra của toàn bộ mạng nơ-ron"
+      },
+      {
+        "id": "B",
+        "text": "Nó tính tổng có trọng số các tín hiệu đầu vào của một nơ-ron"
+      },
+      {
+        "id": "C",
+        "text": "Nó tính đầu ra của một nơ-ron khi biết đầu vào tổng hợp (net input) của nó"
+      },
+      {
+        "id": "D",
+        "text": "Nó tính đầu ra của một nơ-ron khi biết các tín hiệu đầu vào của nó"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Hàm kích hoạt (activation function)** nhận đầu vào tổng hợp (net input $z = \\sum w_i x_i + b$) của một nơ-ron và biến đổi thành giá trị đầu ra của nơ-ron đó.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_036",
+    "stt": 36,
+    "source": "20222",
+    "topic": "neural_network",
+    "tag": "ann_architecture",
+    "type": "single_choice",
+    "question": "Một mạng nơ-ron có thể được xem như một hàm phi tuyến. Hàm đó phi tuyến theo yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cả tín hiệu đầu vào $x$ và các trọng số"
+      },
+      {
+        "id": "B",
+        "text": "Các trọng số"
+      },
+      {
+        "id": "C",
+        "text": "Tín hiệu đầu vào $x$"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Nhờ các hàm kích hoạt phi tuyến qua các tầng, mạng nơ-ron là hàm phi tuyến theo **cả đầu vào $x$ và bộ trọng số**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_037",
+    "stt": 37,
+    "source": "20222",
+    "topic": "neural_network",
+    "tag": "ann_architecture",
+    "type": "multiple_choice",
+    "question": "Khi huấn luyện một mạng nơ-ron, chúng ta đang cố gắng tìm kiếm ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một hàm trong họ các hàm, ánh xạ từ một ví dụ đầu vào sang một đầu ra"
+      },
+      {
+        "id": "B",
+        "text": "Bộ trọng số tốt nhất trong không gian trọng số"
+      },
+      {
+        "id": "C",
+        "text": "Các siêu tham số (hyper-parameters) cho hiệu năng tốt nhất"
+      },
+      {
+        "id": "D",
+        "text": "Một ước lượng về lỗi kiểm thử"
+      },
+      {
+        "id": "E",
+        "text": "Một cấu hình của kiến trúc mạng"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Quá trình **huấn luyện** mạng nơ-ron tìm **bộ trọng số tối ưu** (**B**) tương ứng với **một hàm ánh xạ từ đầu vào sang đầu ra** (**A**) trong họ hàm xác định bởi kiến trúc mạng. (Các siêu tham số **C** và kiến trúc **E** được chọn ở bước lựa chọn mô hình, không phải tối ưu trong quá trình huấn luyện trọng số).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_038",
+    "stt": 38,
+    "source": "20222",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "multiple_choice",
+    "question": "[Nội dung câu hỏi bị thanh đếm giờ đầu trang 12 che khuất]",
+    "options": [
+      {
+        "id": "A",
+        "text": "luôn hội tụ về một cách phân cụm cực tiểu hóa khoảng cách bình phương trung bình giữa vector và đại diện cụm"
+      },
+      {
+        "id": "B",
+        "text": "có thể hội tụ về các cách phân cụm cuối cùng khác nhau, phụ thuộc vào cách chọn ban đầu của các tâm cụm"
+      },
+      {
+        "id": "C",
+        "text": "nhạy cảm với các điểm ngoại lai (outliers)"
+      }
+    ],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": true,
+    "review_note": "Nội dung câu hỏi bị thanh đếm giờ che khuất (không rõ câu hỏi yêu cầu chọn phát biểu ĐÚNG hay SAI).",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20222_039",
+    "stt": 39,
+    "source": "20222",
+    "topic": "clustering",
+    "tag": "clustering_basics",
+    "type": "single_choice",
+    "question": "Một cụm (cluster) là",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một nhóm các đối tượng giống nhau và khác biệt đáng kể so với các đối tượng ở nhóm khác"
+      },
+      {
+        "id": "B",
+        "text": "Biểu diễn tượng trưng về các sự kiện hoặc ý tưởng mà từ đó có thể trích xuất thông tin"
+      },
+      {
+        "id": "C",
+        "text": "Một nhóm các đối tượng giống hoặc khác nhau"
+      },
+      {
+        "id": "D",
+        "text": "Phép toán trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho một thuật toán học máy hoặc khai phá dữ liệu"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Định nghĩa chuẩn của **cụm (cluster)**: tập hợp các đối tượng có độ tương đồng cao bên trong cụm và khác biệt lớn với các cụm khác.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_040",
+    "stt": 40,
+    "source": "20222",
+    "topic": "clustering",
+    "tag": "kmeans_calculation",
+    "type": "single_choice",
+    "question": "Xét tập dữ liệu sau: $A = (0; 2)$, $B = (0; 1)$ và $C = (1; 0)$. Thuật toán K-means (với khoảng cách Euclidean) được khởi tạo với các tâm cụm tại A và B. Khi hội tụ, hai tâm cụm sẽ nằm tại",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C$ và trung điểm của $AB$"
+      },
+      {
+        "id": "B",
+        "text": "$A$ và $B$"
+      },
+      {
+        "id": "C",
+        "text": "$A$ và $C$"
+      },
+      {
+        "id": "D",
+        "text": "$A$ và trung điểm của $BC$"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Khởi tạo hai tâm cụm $\\mu_1^{(0)} = A(0; 2)$ và $\\mu_2^{(0)} = B(0; 1)$:\n- **Vòng lặp 1 (gán cụm):** $A$ thuộc cụm $1$, $B$ thuộc cụm $2$. Với $C(1; 0)$:\n  $$d(C, A) = \\sqrt{(1-0)^2 + (0-2)^2} = \\sqrt{5}, \\quad d(C, B) = \\sqrt{(1-0)^2 + (0-1)^2} = \\sqrt{2}$$\n  Vì $\\sqrt{2} < \\sqrt{5}$ nên $C$ thuộc cụm $2$. Ta có $C_1 = \\{A\\}$ và $C_2 = \\{B, C\\}$.\n- **Cập nhật tâm cụm:** $\\mu_1^{(1)} = A(0; 2)$ và $\\mu_2^{(1)} = \\left(\\frac{0+1}{2}; \\frac{1+0}{2}\\right) = (0.5; 0.5)$ (trung điểm của $BC$).\n- **Vòng lặp 2 (kiểm tra hội tụ):** $d(B, \\mu_2^{(1)}) = \\sqrt{0.5} < 1 = d(B, \\mu_1^{(1)})$ và $d(C, \\mu_2^{(1)}) = \\sqrt{0.5} < \\sqrt{5} = d(C, \\mu_1^{(1)})$, phân cụm không đổi nên thuật toán hội tụ.\n\nVậy đáp án đúng là **D** ($A$ và trung điểm của $BC$).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_041",
+    "stt": 41,
+    "source": "20222",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "single_choice",
+    "question": "Thuật toán K-means ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "yêu cầu số chiều của không gian đặc trưng không lớn hơn số lượng mẫu"
+      },
+      {
+        "id": "B",
+        "text": "cực tiểu hóa phương sai trong cụm đối với một số lượng cụm cho trước"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Dù một số lựa chọn giữa bị che, phát biểu **\"cực tiểu hóa phương sai trong cụm đối với một số lượng cụm cho trước\"** là bản chất toán học chính xác của hàm mục tiêu K-means (SSE / within-cluster variance).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12,
+      13
+    ],
+    "needs_review": true,
+    "review_note": "Các lựa chọn nằm giữa lựa chọn A (cuối trang 12) và lựa chọn cuối (phần trên bị cắt nhẹ ở đầu trang 13) của câu #41dbd9 bị thanh đếm giờ đầu trang 13 che khuất.",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_042",
+    "stt": 42,
+    "source": "20222",
+    "topic": "clustering",
+    "tag": "kmeans_calculation",
+    "type": "single_choice",
+    "question": "Bạn muốn phân cụm 7 điểm thành 3 cụm bằng thuật toán phân cụm k-Means (với khoảng cách Euclidean). Giả sử sau vòng lặp đầu tiên, các cụm C1, C2 và C3 chứa các điểm hai chiều sau: C1 chứa 2 điểm $\\{(0,6), (6,0)\\}$, C2 chứa 3 điểm $\\{(2,2), (4,4), (6,6)\\}$, và C3 chứa 2 điểm $\\{(5,5), (7,7)\\}$. Các tâm cụm được tính cho 3 cụm này là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C1: (3,3), C2: (4,4), C3: (6,6)"
+      },
+      {
+        "id": "B",
+        "text": "C1: (6,6), C2: (12,12), C3: (12,12)"
+      },
+      {
+        "id": "C",
+        "text": "C1: (0,0), C2: (48,48), C3: (35,35)"
+      },
+      {
+        "id": "D",
+        "text": "C1: (3,3), C2: (6,6), C3: (12,12)"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Tâm cụm mới là trung bình cộng tọa độ các điểm trong cụm:\n- $C_1 = \\{(0,6), (6,0)\\} \\Rightarrow \\left(\\frac{0+6}{2}, \\frac{6+0}{2}\\right) = (3, 3)$\n- $C_2 = \\{(2,2), (4,4), (6,6)\\} \\Rightarrow \\left(\\frac{2+4+6}{3}, \\frac{2+4+6}{3}\\right) = (4, 4)$\n- $C_3 = \\{(5,5), (7,7)\\} \\Rightarrow \\left(\\frac{5+7}{2}, \\frac{5+7}{2}\\right) = (6, 6)$",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_043",
+    "stt": 43,
+    "source": "20222",
+    "topic": "association_rules",
+    "tag": "generate_association_rules",
+    "type": "multiple_choice",
+    "question": "Thuật toán Apriori làm những gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "cắt tỉa những luật có độ hỗ trợ (support) thấp hơn ngưỡng hỗ trợ tối thiểu (minsup)"
+      },
+      {
+        "id": "B",
+        "text": "cắt tỉa những luật có độ hỗ trợ (support) cao hơn ngưỡng hỗ trợ tối thiểu (minsup)"
+      },
+      {
+        "id": "C",
+        "text": "sinh ra những luật có độ tin cậy (confidence) thấp hơn ngưỡng tin cậy tối thiểu (minconf)"
+      },
+      {
+        "id": "D",
+        "text": "sinh ra những luật có độ tin cậy (confidence) cao hơn ngưỡng tin cậy tối thiểu (minconf)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Thuật toán Apriori loại bỏ các ứng viên/luật có $\\text{support} < \\text{minsup}$ (**A**) và chỉ sinh các luật có $\\text{confidence} \\ge \\text{minconf}$ (**D**).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_044",
+    "stt": 44,
+    "source": "20222",
+    "topic": "association_rules",
+    "tag": "support_count",
+    "type": "single_choice",
+    "question": "Tổng số hỗ trợ (support count) của tập mục (itemset) A có nghĩa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng số giao dịch không chứa A"
+      },
+      {
+        "id": "B",
+        "text": "Số lượng giao dịch không chứa A / Tổng số giao dịch"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng giao dịch chứa A / Tổng số giao dịch"
+      },
+      {
+        "id": "D",
+        "text": "Tổng số giao dịch chứa A"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "**Support count** của tập mục $A$ là tổng số giao dịch trong cơ sở dữ liệu có chứa $A$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20222_045",
+    "stt": 45,
+    "source": "20222",
+    "topic": "association_rules",
+    "tag": "apriori_calculation",
+    "type": "unknown",
+    "question": "Xét một tập gồm 6 giao dịch như trong bảng sau:\n\n| Transaction ID | Bought items |\n|---|---|\n| T1 | {A, B, E} |\n\n[Các dòng T2–T6 của bảng, câu hỏi và các lựa chọn bị cắt mất ở trang 14]",
+    "options": [],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      14
+    ],
+    "needs_review": true,
+    "review_note": "Bảng giao dịch T2–T6, câu hỏi và lựa chọn bị cắt mất ở trang 14 trong PDF 20222.",
+    "answer_source": "unanswered"
+  }
+]

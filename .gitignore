@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.local
+*.bak
+node_modules/
+dist/
+ml-lab-history*.json
+history*.json

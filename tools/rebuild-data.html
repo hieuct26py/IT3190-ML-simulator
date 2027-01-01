@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Công cụ tái sinh questions-data.js | ML Lab</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <main class="app-main" style="max-width: 760px;">
+      <h1>Tái sinh file dữ liệu runtime (questions-data.js)</h1>
+      <p style="color: var(--text-muted);">
+        Dùng công cụ này khi bạn cập nhật <code>questions_all.json</code> (hoặc bổ sung
+        <code>correct_answers</code>, <code>explanation</code>) mà không cần cài Python hay npm.
+      </p>
+
+      <div class="flat-panel" style="display: flex; flex-direction: column; gap: 14px;">
+        <div class="field">
+          <label for="f-questions" class="field-label">1. Chọn questions_all.json (bắt buộc)</label>
+          <input id="f-questions" type="file" accept=".json,application/json" />
+        </div>
+        <div class="field">
+          <label for="f-blueprints" class="field-label">2. Chọn exam_blueprints.json (tùy chọn)</label>
+          <input id="f-blueprints" type="file" accept=".json,application/json" />
+        </div>
+        <div class="field">
+          <label for="f-tags" class="field-label">3. Chọn tags_catalog.json (tùy chọn)</label>
+          <input id="f-tags" type="file" accept=".json,application/json" />
+        </div>
+
+        <div id="status-box" class="notice notice-info" hidden></div>
+
+        <div>
+          <button id="btn-generate" type="button" class="btn btn-primary">
+            Tạo và tải về questions-data.js
+          </button>
+        </div>
+      </div>
+
+      <p style="margin-top: 16px;">
+        Sau khi tải về, thay thế file <code>data/questions-data.js</code> rồi mở lại
+        <a href="../index.html">index.html</a>.
+      </p>
+    </main>
+
+    <script>
+      function readJsonFile(input) {
+        return new Promise(function (resolve, reject) {
+          var file = input.files && input.files[0];
+          if (!file) {
+            resolve(null);
+            return;
+          }
+          var reader = new FileReader();
+          reader.onload = function () {
+            try {
+              resolve(JSON.parse(String(reader.result || '')));
+            } catch (e) {
+              reject(new Error('File ' + file.name + ' không phải JSON hợp lệ.'));
+            }
+          };
+          reader.onerror = function () {
+            reject(new Error('Không thể đọc file ' + file.name));
+          };
+          reader.readAsText(file, 'utf-8');
+        });
+      }
+
+      document.getElementById('btn-generate').addEventListener('click', function () {
+        var box = document.getElementById('status-box');
+        box.hidden = true;
+
+        Promise.all([
+          readJsonFile(document.getElementById('f-questions')),
+          readJsonFile(document.getElementById('f-blueprints')),
+          readJsonFile(document.getElementById('f-tags')),
+        ])
+          .then(function (results) {
+            var questions = results[0];
+            if (!Array.isArray(questions) || questions.length === 0) {
+              throw new Error('Vui lòng chọn file questions_all.json chứa mảng câu hỏi hợp lệ.');
+            }
+            var payload = {
+              questions: questions,
+              blueprints: results[1] || undefined,
+              tagsCatalog: results[2] || undefined,
+              generatedAt: new Date().toISOString(),
+            };
+            var safeJson = JSON.stringify(payload)
+              .replace(/<\/script/gi, '<\\/script')
+              .replace(/\u2028/g, '\\u2028')
+              .replace(/\u2029/g, '\\u2029');
+            var outputJs =
+              '// Generated offline via tools/rebuild-data.html\nwindow.MLLabBank = ' +
+              safeJson +
+              ';\n';
+
+            var blob = new Blob([outputJs], { type: 'application/javascript;charset=utf-8' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'questions-data.js';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+
+            box.className = 'notice notice-info';
+            box.textContent =
+              'Đã tạo thành công questions-data.js với ' + questions.length + ' câu hỏi.';
+            box.hidden = false;
+          })
+          .catch(function (err) {
+            box.className = 'notice notice-error';
+            box.textContent = err.message || 'Có lỗi xảy ra.';
+            box.hidden = false;
+          });
+      });
+    </script>
+  </body>
+</html>

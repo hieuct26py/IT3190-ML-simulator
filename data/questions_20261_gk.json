@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "ML_20261_GK_001",
+    "stt": 1,
+    "source": "20261_gk",
+    "topic": "probabilistic_model",
+    "tag": "mle",
+    "type": "short_answer",
+    "question": "Cho bộ dữ liệu học máy có giám sát gồm giá trị thuộc tính và nhãn (att, label) như sau\n\n$D = \\{(1.75, Y); (1.71, Y); (1.68, Y); (1.72, Y); (1.77, Y); (1.74, N); (1.80, N); (1.85, N); (1.65, N); (1.91, N)\\}$\n\nGiả thiết thuộc tính trên tuân theo phân bố chuẩn $N(\\mu, \\sigma)$. Hãy ước lượng độ lệch chuẩn tối ưu? Biết rằng tập nhãn $\\text{label} = \\{Y, N\\}$ và độ lệch chuẩn làm tròn 3 số phần thập phân",
+    "options": [],
+    "correct_answers": [
+      "0.074"
+    ],
+    "explanation": "Tập 10 giá trị thuộc tính `att`: $1.75, 1.71, 1.68, 1.72, 1.77, 1.74, 1.80, 1.85, 1.65, 1.91$.\n\n1. Trung bình ước lượng (MLE): $\\hat{\\mu} = \\frac{1}{10}\\sum_{i=1}^{10} x_i = \\frac{17.58}{10} = 1.758$.\n2. Phương sai ước lượng cực đại (MLE): $\\hat{\\sigma}^2 = \\frac{1}{10}\\sum_{i=1}^{10} (x_i - 1.758)^2 = \\frac{0.05536}{10} = 0.005536$.\n3. Độ lệch chuẩn tối ưu (MLE): $\\hat{\\sigma} = \\sqrt{0.005536} \\approx 0.074404 \\approx \\mathbf{0.074}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "short_answer_rules": {
+      "mode": "numeric",
+      "tolerance": 0.002
+    },
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_002",
+    "stt": 2,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "regression_calculation",
+    "type": "single_choice",
+    "question": "Cho một tập huấn luyện\n\n$D = \\{(1, -2); (1.02, -0.17); (3, 1.61); (-2.5, -2); (1.44, 0.1); (5, 3.36)\\}$\n\nSau khi dùng phương pháp bình phương tối thiểu (OLS) để huấn luyện một mô hình tuyến tính thì đạt được giá trị tối ưu nằm trong khoảng giá trị nào, biết hàm dự đoán tuyến tính công thức $f(x) = w_0 + w_1 x$",
+    "options": [
+      {
+        "id": "A",
+        "text": "$w_0 \\in [3, 4.5]; w_1 \\in [1, 2]$"
+      },
+      {
+        "id": "B",
+        "text": "$w_0 \\in [0.4, 0.6]; w_1 \\in [0.6, 0.7]$"
+      },
+      {
+        "id": "C",
+        "text": "$w_0 \\in [-0.7, -0.65]; w_1 \\in [0.69, 0.75]$"
+      },
+      {
+        "id": "D",
+        "text": "$w_0 \\in [-1, -0.5]; w_1 \\in [0.7, 0.8]$"
+      },
+      {
+        "id": "E",
+        "text": "$w_0 \\in [-1, -0.7]; w_1 \\in [-1, 0]$"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Với $n = 6$ điểm: $(1,-2), (1.02,-0.17), (3,1.61), (-2.5,-2), (1.44,0.1), (5,3.36)$:\n\n- $\\bar{x} = \\frac{8.96}{6} \\approx 1.4933$, $\\bar{y} = \\frac{0.90}{6} = 0.15$.\n- $w_1 = \\frac{\\sum (x_i - \\bar{x})(y_i - \\bar{y})}{\\sum (x_i - \\bar{x})^2} \\approx 0.7506 \\in [0.7, 0.8]$.\n- $w_0 = \\bar{y} - w_1 \\bar{x} \\approx 0.15 - 0.7506 \\times 1.4933 \\approx -0.9709 \\in [-1, -0.5]$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_003",
+    "stt": 3,
+    "source": "20261_gk",
+    "topic": "knn",
+    "tag": "knn_parameter_k",
+    "type": "single_choice",
+    "question": "Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?\n1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.\n2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi).",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "1 và 2"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "Không phải 1, cũng không phải 2"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Cả hai nhận định đều đúng: $K$ quá lớn dễ kéo theo điểm thuộc lớp khác vào tập láng giềng; $K$ quá nhỏ khiến mô hình nhạy cảm với điểm nhiễu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_004",
+    "stt": 4,
+    "source": "20261_gk",
+    "topic": "random_forest",
+    "tag": "random_forest_basics",
+    "type": "single_choice",
+    "question": "Đâu là lý do chính đối với việc sử dụng rừng ngẫu nhiên (random forest) để thay cho cây quyết định (decision tree)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Để ngăn chặn overfitting"
+      },
+      {
+        "id": "B",
+        "text": "Để giảm thời gian suy dẫn"
+      },
+      {
+        "id": "C",
+        "text": "Để ngăn chặn underfitting"
+      },
+      {
+        "id": "D",
+        "text": "Để giảm chi phí tính toán"
+      },
+      {
+        "id": "E",
+        "text": "Không phải các lựa chọn khác"
+      },
+      {
+        "id": "F",
+        "text": "Để ngăn chặn cả underfitting và overfitting"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Cây quyết định đơn lẻ dễ bị **quá khớp (overfitting)** (phương sai cao). Random Forest kết hợp nhiều cây trên các tập bootstrap và chọn ngẫu nhiên tập con đặc trưng để giảm phương sai và **ngăn chặn overfitting**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_005",
+    "stt": 5,
+    "source": "20261_gk",
+    "topic": "preprocessing",
+    "tag": "distance_calculation",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh"
+      },
+      {
+        "id": "B",
+        "text": "Hàm khoảng cách Manhattan được dùng cho các biến kiểu liên tục hoặc kiểu định danh"
+      },
+      {
+        "id": "C",
+        "text": "Hàm khoảng cách Manhattan được dùng cho các biến (thuộc tính) kiểu liên tục"
+      },
+      {
+        "id": "D",
+        "text": "Hàm khoảng cách Manhattan không dùng được cho các biến (thuộc tính) số nguyên"
+      },
+      {
+        "id": "E",
+        "text": "Hàm khoảng cách Manhattan có thể có giá trị âm"
+      },
+      {
+        "id": "F",
+        "text": "Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Khoảng cách Manhattan $d(x, y) = \\sum |x_i - y_i| \\ge 0$ được dùng cho **các biến kiểu số/liên tục** (không dùng cho định danh).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2,
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_006",
+    "stt": 6,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "lasso_regression",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây KHÔNG hợp lý? Biết rằng, sau khi huấn luyện một hàm hồi quy tuyến tính bằng LASSO, ta thu được một hệ số hàm hồi quy $w_j = 0$",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thuộc tính thứ j sẽ tạo giá trị không khi nhân với chiều tuyến tính tương ứng dữ liệu x"
+      },
+      {
+        "id": "B",
+        "text": "Thuộc tính thứ j độc lập với biến đầu ra"
+      },
+      {
+        "id": "C",
+        "text": "Thuộc tính thứ j có thể dư thừa trong bài toán hồi quy"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Trong LASSO, hệ số $w_j = 0$ cho thấy thuộc tính thứ $j$ bị loại bỏ vì có thể **dư thừa** (ví dụ tương quan tuyến tính mạnh với thuộc tính khác đã được chọn) và không đóng góp vào tổ hợp tuyến tính (**A, C hợp lý**). Tuy nhiên **không thể suy ra thuộc tính $j$ độc lập thống kê với biến đầu ra** (**B không hợp lý**).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_007",
+    "stt": 7,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Đâu là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả của mô hình học máy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ảnh hưởng xấu của sự mất cân bằng giữa các lớp"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả các lựa chọn khác đều sai"
+      },
+      {
+        "id": "C",
+        "text": "Ảnh hưởng xấu của thời gian đánh giá"
+      },
+      {
+        "id": "D",
+        "text": "Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Lấy mẫu phân tầng (stratified sampling) bảo đảm tỷ lệ giữa các lớp được giữ nguyên khi chia tập Hold-out, khắc phục ảnh hưởng xấu của sự **mất cân bằng lớp**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_008",
+    "stt": 8,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng, tất nhiên rồi"
+      },
+      {
+        "id": "B",
+        "text": "Không, nó là một chiến lược để đánh giá một mô hình"
+      },
+      {
+        "id": "C",
+        "text": "Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước"
+      },
+      {
+        "id": "D",
+        "text": "Đúng, nó là phương pháp học máy có tham số"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Hold-out là chiến lược phân chia dữ liệu để **đánh giá mô hình**, không phải bước tiền xử lý hay thuật toán học máy.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3,
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_009",
+    "stt": 9,
+    "source": "20261_gk",
+    "topic": "knn",
+    "tag": "knn_prediction",
+    "type": "short_answer",
+    "question": "Cho bộ dữ liệu học máy có giám sát gồm cặp dữ liệu hai chiều thuộc tính số thực và nhãn ([att1, att2], label) như sau\n\n$D = \\{([1.75, 1.80], +1); ([1.71, 1.68], +1); ([1.68, 1.85], +1); ([1.72, 1.71], +1); ([1.77, 1.68], +1); ([1.74, 1.65], -1); ([1.80, 1.85], -1); ([1.85, 1.5], -1); ([1.65, 1.76], -1); ([1.91, 1.65], -1)\\}$\n\nHãy cho biết nhãn của lớp dự đoán K-láng giềng gần nhất với $K = 3$ sử dụng khoảng cách Manhattan với mẫu kiểm tra $z = [1.70, 1.75]$? Biết rằng tập nhãn $\\text{label} = \\{+1, -1\\}$.",
+    "options": [],
+    "correct_answers": [
+      "+1"
+    ],
+    "explanation": "Tính khoảng cách Manhattan $d(p, z) = |p_1 - 1.70| + |p_2 - 1.75|$ tới $z = [1.70, 1.75]$:\n1. $[1.65, 1.76]$ (nhãn $-1$): $|{-0.05}| + |0.01| = 0.06$\n2. $[1.72, 1.71]$ (nhãn $+1$): $|0.02| + |{-0.04}| = 0.06$\n3. $[1.71, 1.68]$ (nhãn $+1$): $|0.01| + |{-0.07}| = 0.08$\n4. $[1.75, 1.80]$ (nhãn $+1$): $0.05 + 0.05 = 0.10$\n\nVới $K = 3$ láng giềng gần nhất ($d = 0.06, 0.06, 0.08$), có **2 nhãn $+1$** và **1 nhãn $-1$**. Vậy nhãn dự đoán là **$+1$**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "short_answer_rules": {
+      "mode": "normalized_text"
+    },
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_010",
+    "stt": 10,
+    "source": "20261_gk",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "single_choice",
+    "question": "Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      },
+      {
+        "id": "B",
+        "text": "Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      },
+      {
+        "id": "C",
+        "text": "Đúng"
+      },
+      {
+        "id": "D",
+        "text": "Sai, nó cung cấp các phương pháp mô phỏng tính toán tốc độ cao"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Đúng**. Học máy cung cấp các phương pháp phân tích dữ liệu quá khứ để đưa ra phán đoán cho các quan sát tương lai.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_011",
+    "stt": 11,
+    "source": "20261_gk",
+    "topic": "preprocessing",
+    "tag": "data_discretization",
+    "type": "short_answer",
+    "question": "Cho tập dữ liệu học máy có giám sát gồm các cặp giá trị thuộc tính số thực và nhãn (att, label) như sau\n\n$D = \\{(1.75, Y); (1.71, Y); (1.68, Y); (1.72, Y); (1.77, Y); (1.74, N); (1.80, N); (1.85, N); (1.65, N); (1.91, N)\\}$\n\nHãy cho biết có bao nhiêu giá trị định danh sau khi rời rạc hóa thuộc tính trên? Biết rằng tập nhãn $\\text{label} = \\{Y, N\\}$.",
+    "options": [],
+    "correct_answers": [],
+    "explanation": "",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": true,
+    "review_note": "Đề bài không nêu rõ phương pháp rời rạc hóa (chia theo entropy/MDLP, chia đều độ rộng hay chia đều tần suất) và số khoảng mong muốn nên chưa đủ căn cứ chốt một số duy nhất.",
+    "answer_source": "unanswered"
+  },
+  {
+    "id": "ML_20261_GK_012",
+    "stt": 12,
+    "source": "20261_gk",
+    "topic": "random_forest",
+    "tag": "random_forest_basics",
+    "type": "single_choice",
+    "question": "Khẳng định nào sau đây là ĐÚNG về các phương pháp random forest và cây quyết định?\n1. Cả 2 phương pháp có thể được sử dụng đối với nhiệm vụ phân loại\n2. Random Forest được sử dụng đối với phân loại trong khi cây quyết định được sử dụng với hồi qui\n3. Random Forest được sử dụng với hồi qui trong khi cây quyết định được sử dụng với phân loại\n4. Cả 2 phương pháp có thể được sử dụng đối với nhiệm vụ hồi qui",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 và 4 cùng sai"
+      },
+      {
+        "id": "B",
+        "text": "2 sai còn 3 đúng"
+      },
+      {
+        "id": "C",
+        "text": "Cả 1 và 4"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ 1 hoặc 4 là đúng"
+      },
+      {
+        "id": "E",
+        "text": "2 và 4 cùng sai"
+      },
+      {
+        "id": "F",
+        "text": "1 sai còn 2 đúng"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Cả **Cây quyết định** và **Random Forest** đều có thể áp dụng cho **cả bài toán phân loại (1) và bài toán hồi quy (4)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_013",
+    "stt": 13,
+    "source": "20261_gk",
+    "topic": "data_mining",
+    "tag": "knowledge_discovery",
+    "type": "single_choice",
+    "question": "Chuỗi hành động nào sau đây là phù hợp nhất khi bạn muốn khám phá tri thức mới từ dữ liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiền xử lý dữ liệu, mô hình hoá, đánh giá kết quả, thu thập dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "Thu thập dữ liệu, tiền xử lý dữ liệu, mô hình hoá, đánh giá kết quả"
+      },
+      {
+        "id": "C",
+        "text": "Mô hình hoá, thu thập dữ liệu, tiền xử lý dữ liệu, đánh giá kết quả"
+      },
+      {
+        "id": "D",
+        "text": "Thu thập dữ liệu, tiền xử lý dữ liệu, đánh giá kết quả, mô hình hoá, phân tích"
+      },
+      {
+        "id": "E",
+        "text": "Tiền xử lý dữ liệu, thu thập dữ liệu, mô hình hoá, đánh giá kết quả"
+      },
+      {
+        "id": "F",
+        "text": "Tiền xử lý dữ liệu, mô hình hoá, thu thập dữ liệu, phân tích, đánh giá kết quả"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Trình tự hợp lý của quy trình khám phá tri thức/học máy: **Thu thập dữ liệu $\\rightarrow$ Tiền xử lý dữ liệu $\\rightarrow$ Mô hình hóa $\\rightarrow$ Đánh giá kết quả**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_014",
+    "stt": 14,
+    "source": "20261_gk",
+    "topic": "introduction",
+    "tag": "learning_tasks",
+    "type": "single_choice",
+    "question": "Kiểu thuật toán học nào có thể sử dụng để đoán các giá trị dạng số?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Học có giám sát"
+      },
+      {
+        "id": "B",
+        "text": "Các phương án trả lời khác đều sai"
+      },
+      {
+        "id": "C",
+        "text": "Học có giám sát và Học không giám sát"
+      },
+      {
+        "id": "D",
+        "text": "Học không giám sát"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Dự đoán giá trị dạng số liên tục (bài toán hồi quy) là nhiệm vụ đặc trưng của **học có giám sát (supervised learning)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_015",
+    "stt": 15,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "model_selection",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau"
+      },
+      {
+        "id": "B",
+        "text": "Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau"
+      },
+      {
+        "id": "C",
+        "text": "Đánh giá nhiều mô hình với các siêu tham số khác nhau giúp lựa chọn được tham số tốt hơn"
+      },
+      {
+        "id": "D",
+        "text": "Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **SAI**: Đánh giá mô hình và lựa chọn mô hình liên kết chặt chẽ với nhau, không độc lập.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_016",
+    "stt": 16,
+    "source": "20261_gk",
+    "topic": "data_mining",
+    "tag": "data_mining_basics",
+    "type": "single_choice",
+    "question": "Khai phá dữ liệu có thể được ứng dụng vào những ngành nào sau đây?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phân tích và quản lý rủi ro doanh nghiệp"
+      },
+      {
+        "id": "B",
+        "text": "Giúp kiện toàn dữ liệu thu thập được"
+      },
+      {
+        "id": "C",
+        "text": "Giúp chuyển đổi dữ liệu về tri thức dễ khai thác"
+      },
+      {
+        "id": "D",
+        "text": "Phân tích và quản lý thị trường"
+      },
+      {
+        "id": "E",
+        "text": "Tất cả các lựa chọn khác"
+      },
+      {
+        "id": "F",
+        "text": "Phát hiện gian lận"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "Khai phá dữ liệu được ứng dụng rộng rãi trong quản lý rủi ro, phân tích thị trường, phát hiện gian lận, chuyển dữ liệu thô thành tri thức và hỗ trợ làm sạch/kiện toàn dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_017",
+    "stt": 17,
+    "source": "20261_gk",
+    "topic": "data_mining",
+    "tag": "data_mining_basics",
+    "type": "single_choice",
+    "question": "Phát biểu nào là đúng về Khai phá dữ liệu (Data Mining - DM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả các lựa chọn khác"
+      },
+      {
+        "id": "B",
+        "text": "Mục đích của DM là tìm các thông tin, các mẫu thích đáng và có ích, đã có từ các tập tài liệu lớn"
+      },
+      {
+        "id": "C",
+        "text": "Mục đích của DM là phát hiện các mẫu, các xu hướng và các kết hợp tường minh, đã có trong các tập dữ liệu lớn"
+      },
+      {
+        "id": "D",
+        "text": "Mục đích của DM là phát hiện các mẫu, các xu hướng và các kết hợp ẩn từ các tập dữ liệu lớn đã có"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Bản chất của **Khai phá dữ liệu (Data Mining)** là tìm ra các mẫu, xu hướng và mối liên kết **ẩn (chưa biết trước)** từ các tập dữ liệu lớn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_018",
+    "stt": 18,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "classification_metrics",
+    "type": "single_choice",
+    "question": "Độ chính xác phân loại (Classification accuracy) là?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Một phép chia nhỏ một tập dữ liệu vào một tập các lớp"
+      },
+      {
+        "id": "D",
+        "text": "Độ đo để đo đạc chất lượng của một mô hình phân loại"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "**Classification accuracy** là độ đo đánh giá chất lượng mô hình phân loại dựa trên tỷ lệ phân loại đúng.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_019",
+    "stt": 19,
+    "source": "20261_gk",
+    "topic": "introduction",
+    "tag": "supervised_unsupervised",
+    "type": "single_choice",
+    "question": "Phương pháp nào sau đây KHÔNG thuộc nhóm học có giám sát?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phân loại Naive Bayes (Naive Bayes Classifiers)"
+      },
+      {
+        "id": "B",
+        "text": "K-means"
+      },
+      {
+        "id": "C",
+        "text": "K láng giềng gần nhất (K nearest neighbors)"
+      },
+      {
+        "id": "D",
+        "text": "Cây quyết định (Decision tree)"
+      },
+      {
+        "id": "E",
+        "text": "Hồi quy tuyến tính với Ridge (Ridge Regression)"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**K-means** là thuật toán phân cụm thuộc **học không giám sát**; các phương án còn lại (Naive Bayes, k-NN, Decision Tree, Ridge Regression) đều là học có giám sát.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_020",
+    "stt": 20,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "linear_regression_basics",
+    "type": "single_choice",
+    "question": "Phát biểu nào dưới đây về hồi quy tuyến tính là ĐÚNG?\nA. Một mô hình hồi quy tuyến tính được học bằng cách lấy trung bình sai khác giữa hàm hồi quy và dữ liệu huấn luyện\nB. Một mô hình hồi quy tuyến tính có thể được học bằng cách cực tiểu hoá sự sai khác giữa hàm hồi quy và dữ liệu huấn luyện\nC. Hồi quy tuyến tính có thể được dùng cho các bài toán hồi quy và phân loại\nD. Hồi quy tuyến tính chỉ được dùng cho bài toán phân loại\nE. Hồi quy tuyến tính chỉ được dùng cho bài toán hồi quy",
+    "options": [
+      {
+        "id": "A",
+        "text": "A và E"
+      },
+      {
+        "id": "B",
+        "text": "A, B, C, D và E"
+      },
+      {
+        "id": "C",
+        "text": "B và C"
+      },
+      {
+        "id": "D",
+        "text": "B và E"
+      },
+      {
+        "id": "E",
+        "text": "A và C"
+      },
+      {
+        "id": "F",
+        "text": "A, B và C"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Đánh giá từng nhận định trong đề bài:\n- **Nhận định A (Sai):** Không học bằng cách lấy trung bình sai khác (sai số dương và âm triệt tiêu nhau), mà cực tiểu hóa tổng bình phương sai số.\n- **Nhận định B (Đúng):** Mô hình hồi quy tuyến tính được học bằng cách cực tiểu hóa hàm mất mát (sai khác giữa hàm hồi quy và dữ liệu huấn luyện).\n- **Nhận định C, D (Sai), nhận định E (Đúng):** Hồi quy tuyến tính dự đoán giá trị liên tục nên chỉ dùng cho **bài toán hồi quy** (phân loại dùng Logistic Regression hoặc các bộ phân loại khác).\n\nVậy các nhận định **B và E** đúng $\\Rightarrow$ chọn đáp án **D**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7,
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_021",
+    "stt": 21,
+    "source": "20261_gk",
+    "topic": "decision_tree",
+    "tag": "decision_tree_basics",
+    "type": "single_choice",
+    "question": "Cây quyết định có thể xử lý ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dữ liệu có số thuộc tính trung bình"
+      },
+      {
+        "id": "B",
+        "text": "Dữ liệu có số thuộc tính cao"
+      },
+      {
+        "id": "C",
+        "text": "Tất cả các lựa chọn khác"
+      },
+      {
+        "id": "D",
+        "text": "Dữ liệu có số thuộc tính thấp"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Cây quyết định có thể áp dụng cho dữ liệu có số lượng thuộc tính thấp, trung bình hoặc cao (vì mỗi nút chỉ chọn thuộc tính phân biệt tốt nhất).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_022",
+    "stt": 22,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "confusion_matrix",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là không chính xác?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FN (false negative) để chỉ mô hình học máy dự đoán một mẫu vào lớp negative và mô hình dự đoán sai so với nhãn thực tế"
+      },
+      {
+        "id": "B",
+        "text": "TN (true negative) để chỉ mô hình dự đoán một mẫu vào lớp negative và mô hình dự đoán đúng so với nhãn thực tế"
+      },
+      {
+        "id": "C",
+        "text": "FP (false positive) để chỉ mô hình dự đoán một mẫu vào lớp positive và mô hình dự đoán sai so với nhãn thực tế"
+      },
+      {
+        "id": "D",
+        "text": "Recall được tính bởi các giá trị TP và FN"
+      },
+      {
+        "id": "E",
+        "text": "Ma trận nhầm lẫn (confusion matrix) được sử dụng cho hồi quy"
+      },
+      {
+        "id": "F",
+        "text": "Precision được tính bởi các giá trị TP và FP"
+      },
+      {
+        "id": "G",
+        "text": "TP (true positive) để chỉ mô hình dự đoán một mẫu vào lớp positive và mô hình dự đoán đúng so với nhãn thực tế"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **KHÔNG chính xác**: **Ma trận nhầm lẫn (Confusion matrix)** chỉ dùng để đánh giá bài toán **phân loại** (so sánh nhãn lớp dự đoán với nhãn lớp thực tế), không dùng cho bài toán hồi quy.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8,
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_023",
+    "stt": 23,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "underfitting",
+    "type": "single_choice",
+    "question": "Hãy chọn phát biểu đúng về Kém khớp (Underfitting)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tập đánh giá cũng chính xác hơn"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả các lựa chọn khác là sai"
+      },
+      {
+        "id": "C",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      },
+      {
+        "id": "D",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      },
+      {
+        "id": "E",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn"
+      },
+      {
+        "id": "F",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai cũng chính xác hơn"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "**Kém khớp (Underfitting)** biểu hiện ở việc mô hình hoạt động kém trên **cả tập huấn luyện lẫn dữ liệu kiểm thử trong tương lai**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_024",
+    "stt": 24,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "ridge_regression",
+    "type": "short_answer",
+    "question": "Cho tập dữ liệu huấn luyện như sau dành cho bài toán hồi quy phi tuyến (Ridge Regression) với siêu tham số $\\lambda = 0.4$\n\n$D = \\{(3, 4); (4, 3); (1, 2); (5, 1)\\}$\n\nVới hàm dự đoán bậc 1\n\n$f(x) = mx + n$\n\nHãy cho biết giá trị bình phương lỗi nhỏ nhất trên tập $D$ có gồm cả đại lượng hiệu chỉnh là? Làm tròn 3 số phần thập phân",
+    "options": [],
+    "correct_answers": [
+      "7.110"
+    ],
+    "explanation": "Áp dụng hàm mục tiêu Ridge Regression chuẩn trong môn học (hiệu chỉnh cả $m$ và $n$ với $\\lambda = 0.4$):\n$$L(m, n) = \\sum_{i=1}^4 (y_i - m x_i - n)^2 + \\lambda (m^2 + n^2)$$\n\nVới $D = \\{(3,4), (4,3), (1,2), (5,1)\\}$, giải hệ phương trình đạo hàm riêng bằng 0:\n- $\\sum x_i = 13$, $\\sum x_i^2 = 51$, $\\sum y_i = 10$, $\\sum x_i y_i = 31$, $M = 4$.\n- $(51 + 0.4)m + 13n = 31$ và $13m + (4 + 0.4)n = 10 \\Rightarrow m \\approx 0.111966,\\; n \\approx 1.941917$.\n- Giá trị mục tiêu nhỏ nhất: $L(m^*, n^*) = \\sum (y_i - m^* x_i - n^*)^2 + 0.4((m^*)^2 + (n^*)^2) \\approx 7.109867 \\approx \\mathbf{7.110}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9,
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "short_answer_rules": {
+      "mode": "numeric",
+      "tolerance": 0.005
+    },
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_025",
+    "stt": 25,
+    "source": "20261_gk",
+    "topic": "decision_tree",
+    "tag": "decision_tree_basics",
+    "type": "single_choice",
+    "question": "Cây quyết định (Decision Tree)...",
+    "options": [
+      {
+        "id": "A",
+        "text": "không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát"
+      },
+      {
+        "id": "B",
+        "text": "là một phương pháp học không giám sát"
+      },
+      {
+        "id": "C",
+        "text": "là một phương pháp học có giám sát"
+      },
+      {
+        "id": "D",
+        "text": "là một phương pháp học không cần dữ liệu huấn luyện"
+      },
+      {
+        "id": "E",
+        "text": "là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát"
+      },
+      {
+        "id": "F",
+        "text": "là một phương pháp học có khả năng sinh ra dữ liệu mới"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Cây quyết định là phương pháp **học có giám sát**, sử dụng dữ liệu có nhãn/đầu ra để huấn luyện.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_026",
+    "stt": 26,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "generalization",
+    "type": "single_choice",
+    "question": "Khả năng tổng quát hoá (Generalization) của một mô hình học máy nói về ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khả năng tạo các phán đoán chính xác cho dữ liệu trong tương lai"
+      },
+      {
+        "id": "B",
+        "text": "Khả năng sử dụng tốt mô hình đó cho một bài toán hoàn toàn mới"
+      },
+      {
+        "id": "C",
+        "text": "Khả năng sử dụng mô hình học máy để tổng quát hóa kết quả bài toán học máy thuần"
+      },
+      {
+        "id": "D",
+        "text": "Khả năng làm cho mô hình đó có thể giải quyết các bài toán lớn hơn"
+      },
+      {
+        "id": "E",
+        "text": "Khả năng giải quyết một tổng quát hóa bài toán đã cho"
+      },
+      {
+        "id": "F",
+        "text": "Khả năng giải quyết một bài toán khác, dựa vào tri thức đã học từ bài toán hiện tại"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Khả năng tổng quát hóa (Generalization)** là năng lực của mô hình đưa ra dự đoán chính xác cho những dữ liệu mới chưa từng thấy trong lúc huấn luyện.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_027",
+    "stt": 27,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "lasso_regression",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là đúng về hồi quy Ridge và Lasso?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả các lựa chọn khác đều sai"
+      },
+      {
+        "id": "B",
+        "text": "Hồi quy Ridge có thể giúp loại bỏ một tập con các thuộc tính không quan trọng"
+      },
+      {
+        "id": "C",
+        "text": "Cả hồi quy Ridge và Lasso đều có thể giúp loại bỏ một tập con các thuộc tính không quan trọng"
+      },
+      {
+        "id": "D",
+        "text": "Hồi quy Lasso có thể giúp loại bỏ một tập con các thuộc tính không quan trọng"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "**LASSO (hiệu chỉnh $L_1$)** tạo nghiệm thưa (ép chính xác nhiều trọng số $w_j = 0$), giúp thực hiện lựa chọn đặc trưng và loại bỏ các thuộc tính không quan trọng. **Ridge ($L_2$)** chỉ thu nhỏ trọng số gần $0$ chứ không triệt tiêu hẳn về $0$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10,
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_028",
+    "stt": 28,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "confusion_matrix",
+    "type": "single_choice",
+    "question": "Giả sử có ma trận nhầm lẫn dưới đây. Độ chính xác của bộ phân loại là bao nhiêu nếu nó phán đoán một người có mua máy tính hay không (Buy_computer=yes/no)\n\n| | Buy_computer = yes | Buy_computer = no | To... |\n|---|---|---|---|\n| Buy_computer = yes | 6954 | 46 | 70... |\n| Buy_computer = no | 412 | 2588 | 30... |\n| Total | 7366 | 2634 | 100... |",
+    "options": [
+      {
+        "id": "A",
+        "text": "(6954 + 46)/10000"
+      },
+      {
+        "id": "B",
+        "text": "(46 + 412)/10000"
+      },
+      {
+        "id": "C",
+        "text": "(6954 + 412)/10000"
+      },
+      {
+        "id": "D",
+        "text": "(6954 + 2588)/10000"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Tổng số mẫu đúng là $TP + TN = 6954 + 2588$, tổng số mẫu là $7000 + 3000 = 10000$, nên $\\text{Accuracy} = \\frac{6954 + 2588}{10000}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": true,
+    "review_note": "Cột Total ở mép phải bảng ma trận nhầm lẫn bị cắt một phần trong ảnh chụp gốc (hiển thị 'To', '70', '30', '100').",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_029",
+    "stt": 29,
+    "source": "20261_gk",
+    "topic": "model_assessment",
+    "tag": "underfitting",
+    "type": "single_choice",
+    "question": "Làm thế nào để loại bỏ vấn đề kém khớp (underfitting) cho một mô hình học máy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng độ phức tạp của mô hình"
+      },
+      {
+        "id": "B",
+        "text": "Thu thập thêm dữ liệu để huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Loại bỏ các tham số không cần thiết"
+      },
+      {
+        "id": "D",
+        "text": "Giảm độ phức tạp của mô hình"
+      },
+      {
+        "id": "E",
+        "text": "Tạo thêm nhiễu cho dữ liệu"
+      },
+      {
+        "id": "F",
+        "text": "Áp dụng thành phần điều phối"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Kém khớp (Underfitting)** xảy ra do mô hình quá đơn giản không học được quy luật dữ liệu, nên cách khắc phục là **tăng độ phức tạp của mô hình** (thêm đặc trưng, dùng mô hình phi tuyến hơn, hoặc giảm regularization).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_030",
+    "stt": 30,
+    "source": "20261_gk",
+    "topic": "preprocessing",
+    "tag": "normalization",
+    "type": "single_choice",
+    "question": "Chuẩn hóa rất quan trọng đối với k-NN vì:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nó cho phép so sánh và phân tích có ý nghĩa giữa các biến."
+      },
+      {
+        "id": "B",
+        "text": "Giúp tránh được vấn đề một thuộc tính có thể đóng vai trò quyết định, lấn át các thuộc tính khác."
+      },
+      {
+        "id": "C",
+        "text": "Nó biến đổi các giá trị thuộc tính thành phạm vi [0, 1] để dễ dàng tính toán."
+      },
+      {
+        "id": "D",
+        "text": "Nó cần thiết để tính toán khoảng cách giữa các mẫu dữ liệu."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Trong k-NN, nếu một thuộc tính có khoảng giá trị lớn hơn hẳn các thuộc tính còn lại, nó sẽ **chi phối hoàn toàn khoảng cách**. Chuẩn hóa giúp các thuộc tính đóng góp công bằng vào phép đo khoảng cách.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_031",
+    "stt": 31,
+    "source": "20261_gk",
+    "topic": "probabilistic_model",
+    "tag": "observed_variable",
+    "type": "single_choice",
+    "question": "Một biến quan sát được có thể biểu diễn",
+    "options": [
+      {
+        "id": "A",
+        "text": "bất kể sự kiện không ngẫu nhiên"
+      },
+      {
+        "id": "B",
+        "text": "một sự kiện mà có thể quan sát được hoặc không"
+      },
+      {
+        "id": "C",
+        "text": "một sự kiện mà không thể quan sát được"
+      },
+      {
+        "id": "D",
+        "text": "một sự kiện mà có thể quan sát được trong thực tế"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Biến quan sát được biểu diễn một đại lượng/sự kiện có thể đo lường hoặc quan sát trực tiếp trong thực tế.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_032",
+    "stt": 32,
+    "source": "20261_gk",
+    "topic": "data_mining",
+    "tag": "data_mining_basics",
+    "type": "single_choice",
+    "question": "Bước \"Data understanding\" trong một quy trình học máy hoặc khai phá dữ liệu nói về ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Việc sử dụng một vài tính toán hoặc trực quan hoá đơn giản cho một tập dữ liệu để giúp ta hiểu vài đặc điểm cơ bản về dữ liệu đó"
+      },
+      {
+        "id": "B",
+        "text": "Việc sử dụng một trong các tiến trình xử lý dữ liệu để tổng quát hóa khái niệm cơ bản của học máy"
+      },
+      {
+        "id": "C",
+        "text": "Việc dùng một số phương pháp khai phá dữ liệu để giúp ta hiểu vài đặc điểm cơ bản về dữ liệu đó"
+      },
+      {
+        "id": "D",
+        "text": "Việc sử dụng một vài phương pháp học máy để làm giàu dữ liệu"
+      },
+      {
+        "id": "E",
+        "text": "Việc dùng một số phương pháp học máy để giúp ta hiểu vài đặc điểm cơ bản về dữ liệu đó"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Data understanding (Hiểu dữ liệu)** là bước dùng thống kê mô tả đơn giản và trực quan hóa để nắm bắt đặc điểm, phân bố và chất lượng ban đầu của dữ liệu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_033",
+    "stt": 33,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "linear_regression_basics",
+    "type": "single_choice",
+    "question": "Mô hình hồi quy sau đây thuộc lớp nào?\n$f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mô hình đa thức"
+      },
+      {
+        "id": "B",
+        "text": "Mô hình trộn nhiều phân bố"
+      },
+      {
+        "id": "C",
+        "text": "Mô hình Bayes"
+      },
+      {
+        "id": "D",
+        "text": "Mô hình phi tuyến"
+      },
+      {
+        "id": "E",
+        "text": "Mô hình phi tham số"
+      },
+      {
+        "id": "F",
+        "text": "Mô hình tuyến tính"
+      }
+    ],
+    "correct_answers": [
+      "F"
+    ],
+    "explanation": "Hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ thuộc lớp **mô hình tuyến tính**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_034",
+    "stt": 34,
+    "source": "20261_gk",
+    "topic": "linear_regression",
+    "tag": "regression_calculation",
+    "type": "short_answer",
+    "question": "Cho bộ dữ liệu học như sau dành cho bài toán hồi quy tuyến tính\n\n$D = \\{(5, 1); (3, 4); (4, 3); (1, 2)\\}$\n\nVới hàm dự đoán bậc 1\n\n$f(x) = mx + n$\n\nHãy cho biết giá trị bình phương lỗi nhỏ nhất trên $D$ là? Làm tròn 3 số phần thập phân",
+    "options": [],
+    "correct_answers": [
+      "4.743"
+    ],
+    "explanation": "Với tập $D = \\{(5, 1), (3, 4), (4, 3), (1, 2)\\}$:\n- $\\bar{x} = \\frac{13}{4} = 3.25$, $\\bar{y} = \\frac{10}{4} = 2.5$.\n- Hệ số góc OLS: $m = \\frac{\\sum (x_i - \\bar{x})(y_i - \\bar{y})}{\\sum (x_i - \\bar{x})^2} = \\frac{-1.5}{8.75} \\approx -0.171429$.\n- Hệ số chặn: $n = \\bar{y} - m\\bar{x} = 2.5 - (-0.171429)(3.25) \\approx 3.057143$.\n- Giá trị tổng bình phương lỗi nhỏ nhất: $\\text{SSE} = \\sum_{i=1}^4 (y_i - (mx_i + n))^2 \\approx 4.742857 \\approx \\mathbf{4.743}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "short_answer_rules": {
+      "mode": "numeric",
+      "tolerance": 0.005
+    },
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_035",
+    "stt": 35,
+    "source": "20261_gk",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "single_choice",
+    "question": "Vai trò của hàm lỗi thực nghiệm (empirical loss) trong Học máy là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Để đo độ phức tạp của mô hình học máy"
+      },
+      {
+        "id": "B",
+        "text": "Để kiểm tra giá trị trung bình trọng số theo thời gian"
+      },
+      {
+        "id": "C",
+        "text": "Không có vai trò gì"
+      },
+      {
+        "id": "D",
+        "text": "Để đo đạc lỗi phán đoán trong tương lai"
+      },
+      {
+        "id": "E",
+        "text": "Để đo chi phí tính toán trong huấn luyện"
+      },
+      {
+        "id": "F",
+        "text": "Để đo đạc lỗi phán đoán theo một nghĩa nào đó và hay được dùng làm hàm mục tiêu khi huấn luyện một mô hình"
+      }
+    ],
+    "correct_answers": [
+      "F"
+    ],
+    "explanation": "**Hàm lỗi thực nghiệm (empirical loss)** đo lường sai số dự đoán trên tập huấn luyện và thường làm hàm mục tiêu tối ưu khi huấn luyện mô hình.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13,
+      14
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_036",
+    "stt": 36,
+    "source": "20261_gk",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Giải thuật học cây quyết định ID3 ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "thường dùng để xác định chiều cao tối ưu của dữ liệu cần phân loại"
+      },
+      {
+        "id": "B",
+        "text": "thường dùng cho bài toán hồi quy"
+      },
+      {
+        "id": "C",
+        "text": "thường dùng cho cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "D",
+        "text": "thường dùng để ước lượng phân bố cho từng lớp nhãn"
+      },
+      {
+        "id": "E",
+        "text": "thường dùng cho bài toán phân loại"
+      },
+      {
+        "id": "F",
+        "text": "không thể dùng cho bài toán phân loại cũng như bài toán hồi quy"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "Thuật toán **ID3** xây dựng cây quyết định cho **bài toán phân loại** dựa trên Entropy và Information Gain.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      14
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_037",
+    "stt": 37,
+    "source": "20261_gk",
+    "topic": "knn",
+    "tag": "knn_distance",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là đúng về giải thuật học K-láng giềng gần nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không có câu trả lời nào đúng"
+      },
+      {
+        "id": "B",
+        "text": "Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      },
+      {
+        "id": "C",
+        "text": "Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      },
+      {
+        "id": "D",
+        "text": "Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Dù dữ liệu có ít hay nhiều thuộc tính số, việc đưa các thuộc tính về cùng thang đo/khoảng giá trị giúp tránh hiện tượng một thuộc tính có thang đo lớn lấn át phép tính khoảng cách.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      14
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_038",
+    "stt": 38,
+    "source": "20261_gk",
+    "topic": "data_mining",
+    "tag": "data_mining_tasks",
+    "type": "single_choice",
+    "question": "Lựa chọn nào sau đây không là một bài toán của Khai phá dữ liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khám phá dữ liệu (Data exploration)"
+      },
+      {
+        "id": "B",
+        "text": "Biến đổi dữ liệu (Data Transformation)"
+      },
+      {
+        "id": "C",
+        "text": "Phân cụm (Cluster analysis)"
+      },
+      {
+        "id": "D",
+        "text": "Trích rút tri thức (Knowledge extraction)"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Biến đổi dữ liệu (Data Transformation)** là một bước thuộc giai đoạn **tiền xử lý dữ liệu** (như chuẩn hóa, rời rạc hóa), không phải là một bài toán khai phá dữ liệu (Data Mining task) như phân cụm, khám phá mẫu/tri thức.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      14,
+      15
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_039",
+    "stt": 39,
+    "source": "20261_gk",
+    "topic": "knn",
+    "tag": "knn_basics",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là đúng về giải thuật học K-láng giềng gần nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Được sử dụng cho cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "B",
+        "text": "Được sử dụng cho bài toán học không giám sát"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ được sử dụng cho bài toán hồi quy"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ được sử dụng cho dữ liệu có biến (thuộc tính) kiểu định danh"
+      },
+      {
+        "id": "E",
+        "text": "Chỉ được sử dụng cho bài toán phân loại"
+      },
+      {
+        "id": "F",
+        "text": "Không có câu trả lời nào đúng"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Thuật toán **K-láng giềng gần nhất (k-NN)** sử dụng được cho **cả bài toán phân loại và bài toán hồi quy**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      15
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20261_GK_040",
+    "stt": 40,
+    "source": "20261_gk",
+    "topic": "introduction",
+    "tag": "supervised_unsupervised",
+    "type": "single_choice",
+    "question": "Sự khác nhau giữa học có giám sát và không giám sát ở đâu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ở tập dữ liệu huấn luyện, học có giám sát thường yêu cầu biết nhãn hoặc đầu ra cho mỗi quan sát cho giai đoạn huấn luyện"
+      },
+      {
+        "id": "B",
+        "text": "Ở cách thức tiền xử lý dữ liệu nhằm tạo hiệu quả mô hình sau huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "Ở phương pháp cài đặt sử dụng các thư viện học máy khác nhau"
+      },
+      {
+        "id": "D",
+        "text": "Ở cách chúng ta huấn luyện một mô hình, học có giám sát đòi hỏi chúng ta phải cung cấp hướng dẫn chi tiết tại mỗi bước để máy có thể học"
+      },
+      {
+        "id": "E",
+        "text": "Ở mục tiêu của thuật toán học, vì học không giám sát thường không thực hiện phán đoán nào cả"
+      },
+      {
+        "id": "F",
+        "text": "Ở kiểu đầu ra, vì nó thường là các số thực trong học có giám sát"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Học có giám sát yêu cầu dữ liệu huấn luyện phải có nhãn hoặc đầu ra mục tiêu, trong khi học không giám sát chỉ làm việc với dữ liệu đầu vào không nhãn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      15
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  }
+]

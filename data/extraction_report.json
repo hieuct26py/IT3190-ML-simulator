@@ -1,0 +1,290 @@
+{
+  "total_questions": 236,
+  "total_exams": 6,
+  "questions_by_source": {
+    "20211": 44,
+    "20212": 39,
+    "20221": 29,
+    "20222": 45,
+    "20242": 39,
+    "20261_gk": 40
+  },
+  "questions_by_exam_type": {
+    "final": 196,
+    "midterm": 40
+  },
+  "questions_by_topic": {
+    "association_rules": 12,
+    "clustering": 21,
+    "data_mining": 7,
+    "decision_tree": 23,
+    "introduction": 18,
+    "knn": 23,
+    "linear_regression": 22,
+    "model_assessment": 39,
+    "neural_network": 10,
+    "other": 1,
+    "preprocessing": 24,
+    "probabilistic_model": 17,
+    "random_forest": 4,
+    "svm": 15
+  },
+  "questions_by_tag": {
+    "activation_function": 3,
+    "ann_architecture": 6,
+    "apriori_calculation": 1,
+    "apriori_complexity": 4,
+    "apriori_prune": 1,
+    "association_rules_basics": 2,
+    "bayes_classification": 4,
+    "class_imbalance": 3,
+    "classification_metrics": 2,
+    "clustering_basics": 6,
+    "confusion_matrix": 3,
+    "cross_validation": 1,
+    "data_discretization": 4,
+    "data_mining_basics": 3,
+    "data_mining_tasks": 2,
+    "decision_tree_basics": 5,
+    "decision_tree_impurity": 2,
+    "decision_tree_prediction": 5,
+    "descriptive_statistics": 3,
+    "dimensionality_reduction": 2,
+    "distance_calculation": 5,
+    "gain_ratio": 1,
+    "generalization": 1,
+    "generate_association_rules": 2,
+    "hard_margin_svm": 2,
+    "holdout_stratified_sampling": 7,
+    "hypothesis_space": 4,
+    "id3": 6,
+    "information_gain": 1,
+    "kmeans_calculation": 4,
+    "kmeans_initialization": 1,
+    "kmeans_properties": 10,
+    "knn_basics": 3,
+    "knn_complexity": 4,
+    "knn_distance": 5,
+    "knn_parameter_k": 6,
+    "knn_prediction": 5,
+    "knowledge_discovery": 2,
+    "lasso_regression": 2,
+    "learning_tasks": 1,
+    "linear_regression_basics": 6,
+    "map": 2,
+    "missing_values": 1,
+    "ml_basics": 9,
+    "mle": 4,
+    "model_evaluation": 2,
+    "model_selection": 6,
+    "normalization": 3,
+    "observed_variable": 4,
+    "ols": 6,
+    "other": 1,
+    "outlier_detection": 1,
+    "overfitting": 8,
+    "perceptron_convergence": 1,
+    "preprocessing_basics": 5,
+    "prior_posterior": 2,
+    "random_forest_basics": 4,
+    "regression_calculation": 2,
+    "regression_generalization": 2,
+    "regularization": 1,
+    "ridge_regression": 4,
+    "slack_variable": 3,
+    "supervised_unsupervised": 4,
+    "support_count": 2,
+    "support_vector": 2,
+    "svm_basics": 1,
+    "svm_dual_problem": 2,
+    "svm_regularization_c": 5,
+    "tree_pruning": 3,
+    "uncertainty": 1,
+    "underfitting": 5
+  },
+  "questions_by_type": {
+    "multiple_choice": 50,
+    "short_answer": 5,
+    "single_choice": 166,
+    "true_false": 13,
+    "unknown": 2
+  },
+  "questions_with_more_than_4_options_count": 44,
+  "questions_with_more_than_4_options_ids": [
+    "ML_20211_010",
+    "ML_20211_016",
+    "ML_20211_020",
+    "ML_20211_025",
+    "ML_20211_045",
+    "ML_20212_006",
+    "ML_20212_010",
+    "ML_20212_012",
+    "ML_20212_018",
+    "ML_20212_034",
+    "ML_20212_038",
+    "ML_20221_015",
+    "ML_20221_017",
+    "ML_20221_021",
+    "ML_20222_022",
+    "ML_20222_025",
+    "ML_20222_027",
+    "ML_20222_031",
+    "ML_20222_037",
+    "ML_20242_001",
+    "ML_20242_004",
+    "ML_20242_015",
+    "ML_20242_019",
+    "ML_20242_020",
+    "ML_20242_022",
+    "ML_20261_GK_002",
+    "ML_20261_GK_004",
+    "ML_20261_GK_005",
+    "ML_20261_GK_012",
+    "ML_20261_GK_013",
+    "ML_20261_GK_016",
+    "ML_20261_GK_019",
+    "ML_20261_GK_020",
+    "ML_20261_GK_022",
+    "ML_20261_GK_023",
+    "ML_20261_GK_025",
+    "ML_20261_GK_026",
+    "ML_20261_GK_029",
+    "ML_20261_GK_032",
+    "ML_20261_GK_033",
+    "ML_20261_GK_035",
+    "ML_20261_GK_036",
+    "ML_20261_GK_039",
+    "ML_20261_GK_040"
+  ],
+  "questions_with_images_count": 0,
+  "questions_with_images_ids": [],
+  "duplicates_removed_total": 11,
+  "duplicates_removed_by_source": {
+    "20211": 0,
+    "20212": 0,
+    "20221": 11,
+    "20222": 0,
+    "20242": 0,
+    "20261_gk": 0
+  },
+  "needs_review_count": 12,
+  "needs_review_items": [
+    {
+      "id": "ML_20221_021",
+      "source": "20221",
+      "stt": null,
+      "source_pages": [
+        25
+      ],
+      "review_note": "Mép phải dòng đầu tiên trong ảnh trang 25 bị cắt nhẹ ('kiểu định dan...'); số thứ tự câu bên trái bị cắt."
+    },
+    {
+      "id": "ML_20221_025",
+      "source": "20221",
+      "stt": 22,
+      "source_pages": [
+        33,
+        34
+      ],
+      "review_note": "Mép phải cột Total trong ảnh bị cắt nhẹ và phía dưới lựa chọn D có viền tròn nhỏ của khả năng còn một lựa chọn bị cắt khỏi khung ảnh (trang 33, 34)."
+    },
+    {
+      "id": "ML_20222_003",
+      "source": "20222",
+      "stt": 3,
+      "source_pages": [
+        1,
+        2
+      ],
+      "review_note": "Lựa chọn A bị cắt ở cuối trang 1 và các lựa chọn ở giữa cùng phần đầu lựa chọn cuối của câu #0c26ac bị thanh đếm giờ đầu trang 2 che khuất trong file PDF."
+    },
+    {
+      "id": "ML_20222_014",
+      "source": "20222",
+      "stt": 14,
+      "source_pages": [
+        4,
+        5
+      ],
+      "review_note": "Các lựa chọn tiếp theo (sau lựa chọn B) của câu #4f3e62 bị thanh đếm giờ đầu trang 5 che khuất trong file PDF."
+    },
+    {
+      "id": "ML_20222_018",
+      "source": "20222",
+      "stt": 18,
+      "source_pages": [
+        5,
+        6
+      ],
+      "review_note": "Toàn bộ nội dung đề bài của câu #4193c1 và phần trên của lựa chọn A ('They are the same') bị thanh đếm giờ đầu trang 6 che khuất trong file PDF."
+    },
+    {
+      "id": "ML_20222_024",
+      "source": "20222",
+      "stt": 24,
+      "source_pages": [
+        7,
+        8
+      ],
+      "review_note": "Câu dẫn giới thiệu ngay phía trên bảng dữ liệu của câu #b9aede bị thanh đếm giờ đầu trang 8 che khuất; bảng dữ liệu, câu hỏi chính và 3 lựa chọn đều đầy đủ."
+    },
+    {
+      "id": "ML_20222_030",
+      "source": "20222",
+      "stt": 30,
+      "source_pages": [
+        9,
+        10
+      ],
+      "review_note": "Các lựa chọn tiếp theo (sau lựa chọn B) của câu #27df10 bị thanh đếm giờ đầu trang 10 che khuất trong file PDF."
+    },
+    {
+      "id": "ML_20222_034",
+      "source": "20222",
+      "stt": 34,
+      "source_pages": [
+        10,
+        11
+      ],
+      "review_note": "Toàn bộ nội dung câu hỏi và các lựa chọn của câu #c42a8e bị thanh đếm giờ đầu trang 11 che khuất hoàn toàn trong file PDF (chỉ thấy tiêu đề ở cuối trang 10 và nút Submit ở đầu trang 11)."
+    },
+    {
+      "id": "ML_20222_038",
+      "source": "20222",
+      "stt": 38,
+      "source_pages": [
+        12
+      ],
+      "review_note": "Tiêu đề và nội dung câu hỏi bị thanh đếm giờ đầu trang 12 che khuất hoàn toàn (có thể còn lựa chọn phía trên A bị che); chỉ đọc được 3 lựa chọn dạng checkbox."
+    },
+    {
+      "id": "ML_20222_041",
+      "source": "20222",
+      "stt": 41,
+      "source_pages": [
+        12,
+        13
+      ],
+      "review_note": "Các lựa chọn nằm giữa lựa chọn A (cuối trang 12) và lựa chọn cuối (phần trên bị cắt nhẹ ở đầu trang 13) của câu #41dbd9 bị thanh đếm giờ đầu trang 13 che khuất."
+    },
+    {
+      "id": "ML_20222_045",
+      "source": "20222",
+      "stt": 45,
+      "source_pages": [
+        14
+      ],
+      "review_note": "Bảng giao dịch bị cắt ngay sau dòng T1 (thiếu T2–T6), phần câu hỏi và toàn bộ các lựa chọn bị mất do file PDF bị cắt ở trang 14."
+    },
+    {
+      "id": "ML_20261_GK_028",
+      "source": "20261_gk",
+      "stt": 28,
+      "source_pages": [
+        11
+      ],
+      "review_note": "Cột Total ở mép phải bảng ma trận nhầm lẫn bị cắt một phần trong ảnh chụp gốc (hiển thị 'To', '70', '30', '100')."
+    }
+  ],
+  "validation_passed": true
+}

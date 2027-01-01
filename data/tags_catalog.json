@@ -1,0 +1,428 @@
+[
+  {
+    "tag": "apriori_complexity",
+    "topic": "association_rules",
+    "display_name_vi": "Độ phức tạp và nút thắt cổ chai của Apriori",
+    "question_count": 4
+  },
+  {
+    "tag": "association_rules_basics",
+    "topic": "association_rules",
+    "display_name_vi": "Kiến thức cơ bản về Luật kết hợp",
+    "question_count": 2
+  },
+  {
+    "tag": "generate_association_rules",
+    "topic": "association_rules",
+    "display_name_vi": "Sinh luật kết hợp trong Apriori",
+    "question_count": 2
+  },
+  {
+    "tag": "support_count",
+    "topic": "association_rules",
+    "display_name_vi": "Tổng số hỗ trợ (Support count)",
+    "question_count": 2
+  },
+  {
+    "tag": "apriori_calculation",
+    "topic": "association_rules",
+    "display_name_vi": "Tính toán khai phá luật kết hợp / Apriori",
+    "question_count": 1
+  },
+  {
+    "tag": "apriori_prune",
+    "topic": "association_rules",
+    "display_name_vi": "Phép cắt tỉa trong Apriori",
+    "question_count": 1
+  },
+  {
+    "tag": "kmeans_properties",
+    "topic": "clustering",
+    "display_name_vi": "Tính chất của thuật toán K-means",
+    "question_count": 10
+  },
+  {
+    "tag": "clustering_basics",
+    "topic": "clustering",
+    "display_name_vi": "Kiến thức cơ bản về Phân cụm",
+    "question_count": 6
+  },
+  {
+    "tag": "kmeans_calculation",
+    "topic": "clustering",
+    "display_name_vi": "Tính toán thuật toán K-means",
+    "question_count": 4
+  },
+  {
+    "tag": "kmeans_initialization",
+    "topic": "clustering",
+    "display_name_vi": "Khởi tạo tâm cụm trong K-means",
+    "question_count": 1
+  },
+  {
+    "tag": "data_mining_basics",
+    "topic": "data_mining",
+    "display_name_vi": "Tổng quan về Khai phá dữ liệu",
+    "question_count": 3
+  },
+  {
+    "tag": "data_mining_tasks",
+    "topic": "data_mining",
+    "display_name_vi": "Các bài toán khai phá dữ liệu",
+    "question_count": 2
+  },
+  {
+    "tag": "knowledge_discovery",
+    "topic": "data_mining",
+    "display_name_vi": "Quy trình khám phá tri thức từ dữ liệu",
+    "question_count": 2
+  },
+  {
+    "tag": "id3",
+    "topic": "decision_tree",
+    "display_name_vi": "Thuật toán cây quyết định ID3",
+    "question_count": 6
+  },
+  {
+    "tag": "decision_tree_basics",
+    "topic": "decision_tree",
+    "display_name_vi": "Kiến thức cơ bản về Cây quyết định",
+    "question_count": 5
+  },
+  {
+    "tag": "decision_tree_prediction",
+    "topic": "decision_tree",
+    "display_name_vi": "Dự đoán nhãn trên Cây quyết định",
+    "question_count": 5
+  },
+  {
+    "tag": "tree_pruning",
+    "topic": "decision_tree",
+    "display_name_vi": "Cắt tỉa và chống quá khớp trên Cây quyết định",
+    "question_count": 3
+  },
+  {
+    "tag": "decision_tree_impurity",
+    "topic": "decision_tree",
+    "display_name_vi": "Độ hỗn tạp và độ phân biệt trong Cây quyết định",
+    "question_count": 2
+  },
+  {
+    "tag": "gain_ratio",
+    "topic": "decision_tree",
+    "display_name_vi": "Tỷ lệ độ lợi (Gain Ratio)",
+    "question_count": 1
+  },
+  {
+    "tag": "information_gain",
+    "topic": "decision_tree",
+    "display_name_vi": "Độ lợi thông tin (Information Gain)",
+    "question_count": 1
+  },
+  {
+    "tag": "ml_basics",
+    "topic": "introduction",
+    "display_name_vi": "Kiến thức cơ bản về Học máy",
+    "question_count": 9
+  },
+  {
+    "tag": "hypothesis_space",
+    "topic": "introduction",
+    "display_name_vi": "Không gian hàm và không gian tham số",
+    "question_count": 4
+  },
+  {
+    "tag": "supervised_unsupervised",
+    "topic": "introduction",
+    "display_name_vi": "Học có giám sát và Học không giám sát",
+    "question_count": 4
+  },
+  {
+    "tag": "learning_tasks",
+    "topic": "introduction",
+    "display_name_vi": "Các bài toán học máy",
+    "question_count": 1
+  },
+  {
+    "tag": "knn_parameter_k",
+    "topic": "knn",
+    "display_name_vi": "Ảnh hưởng của tham số K trong K-NN",
+    "question_count": 6
+  },
+  {
+    "tag": "knn_distance",
+    "topic": "knn",
+    "display_name_vi": "Hàm khoảng cách và tỷ lệ thuộc tính trong K-NN",
+    "question_count": 5
+  },
+  {
+    "tag": "knn_prediction",
+    "topic": "knn",
+    "display_name_vi": "Tính toán và dự đoán bằng K-NN",
+    "question_count": 5
+  },
+  {
+    "tag": "knn_complexity",
+    "topic": "knn",
+    "display_name_vi": "Độ phức tạp tính toán của K-NN",
+    "question_count": 4
+  },
+  {
+    "tag": "knn_basics",
+    "topic": "knn",
+    "display_name_vi": "Kiến thức cơ bản về K-NN",
+    "question_count": 3
+  },
+  {
+    "tag": "linear_regression_basics",
+    "topic": "linear_regression",
+    "display_name_vi": "Kiến thức cơ bản về Hồi quy tuyến tính",
+    "question_count": 6
+  },
+  {
+    "tag": "ols",
+    "topic": "linear_regression",
+    "display_name_vi": "Phương pháp bình phương tối thiểu (OLS)",
+    "question_count": 6
+  },
+  {
+    "tag": "ridge_regression",
+    "topic": "linear_regression",
+    "display_name_vi": "Hồi quy Ridge (Hiệu chỉnh L2)",
+    "question_count": 4
+  },
+  {
+    "tag": "lasso_regression",
+    "topic": "linear_regression",
+    "display_name_vi": "Hồi quy LASSO (Hiệu chỉnh L1)",
+    "question_count": 2
+  },
+  {
+    "tag": "regression_calculation",
+    "topic": "linear_regression",
+    "display_name_vi": "Tính toán hồi quy tuyến tính",
+    "question_count": 2
+  },
+  {
+    "tag": "regression_generalization",
+    "topic": "linear_regression",
+    "display_name_vi": "Khả năng tổng quát hóa trong hồi quy tuyến tính",
+    "question_count": 2
+  },
+  {
+    "tag": "overfitting",
+    "topic": "model_assessment",
+    "display_name_vi": "Quá khớp (Overfitting)",
+    "question_count": 8
+  },
+  {
+    "tag": "holdout_stratified_sampling",
+    "topic": "model_assessment",
+    "display_name_vi": "Hold-out và lấy mẫu phân tầng",
+    "question_count": 7
+  },
+  {
+    "tag": "model_selection",
+    "topic": "model_assessment",
+    "display_name_vi": "Lựa chọn mô hình (Model selection)",
+    "question_count": 6
+  },
+  {
+    "tag": "underfitting",
+    "topic": "model_assessment",
+    "display_name_vi": "Kém khớp (Underfitting)",
+    "question_count": 5
+  },
+  {
+    "tag": "class_imbalance",
+    "topic": "model_assessment",
+    "display_name_vi": "Dữ liệu mất cân bằng lớp",
+    "question_count": 3
+  },
+  {
+    "tag": "confusion_matrix",
+    "topic": "model_assessment",
+    "display_name_vi": "Ma trận nhầm lẫn (Confusion matrix)",
+    "question_count": 3
+  },
+  {
+    "tag": "classification_metrics",
+    "topic": "model_assessment",
+    "display_name_vi": "Độ đo đánh giá phân loại",
+    "question_count": 2
+  },
+  {
+    "tag": "model_evaluation",
+    "topic": "model_assessment",
+    "display_name_vi": "Đánh giá mô hình (Model evaluation)",
+    "question_count": 2
+  },
+  {
+    "tag": "cross_validation",
+    "topic": "model_assessment",
+    "display_name_vi": "Đánh giá chéo (Cross-validation)",
+    "question_count": 1
+  },
+  {
+    "tag": "generalization",
+    "topic": "model_assessment",
+    "display_name_vi": "Khả năng tổng quát hóa (Generalization)",
+    "question_count": 1
+  },
+  {
+    "tag": "regularization",
+    "topic": "model_assessment",
+    "display_name_vi": "Hiệu chỉnh mô hình (Regularization)",
+    "question_count": 1
+  },
+  {
+    "tag": "ann_architecture",
+    "topic": "neural_network",
+    "display_name_vi": "Kiến trúc và tính chất mạng nơ-ron nhân tạo",
+    "question_count": 6
+  },
+  {
+    "tag": "activation_function",
+    "topic": "neural_network",
+    "display_name_vi": "Hàm kích hoạt (Activation function)",
+    "question_count": 3
+  },
+  {
+    "tag": "perceptron_convergence",
+    "topic": "neural_network",
+    "display_name_vi": "Sự hội tụ của thuật toán Perceptron",
+    "question_count": 1
+  },
+  {
+    "tag": "other",
+    "topic": "other",
+    "display_name_vi": "Chưa xác định / Cần kiểm tra",
+    "question_count": 1
+  },
+  {
+    "tag": "distance_calculation",
+    "topic": "preprocessing",
+    "display_name_vi": "Tính toán và hàm khoảng cách",
+    "question_count": 5
+  },
+  {
+    "tag": "preprocessing_basics",
+    "topic": "preprocessing",
+    "display_name_vi": "Tổng quan tiền xử lý dữ liệu",
+    "question_count": 5
+  },
+  {
+    "tag": "data_discretization",
+    "topic": "preprocessing",
+    "display_name_vi": "Rời rạc hóa dữ liệu (Data discretization)",
+    "question_count": 4
+  },
+  {
+    "tag": "descriptive_statistics",
+    "topic": "preprocessing",
+    "display_name_vi": "Thống kê mô tả cơ bản",
+    "question_count": 3
+  },
+  {
+    "tag": "normalization",
+    "topic": "preprocessing",
+    "display_name_vi": "Chuẩn hóa dữ liệu (Normalization)",
+    "question_count": 3
+  },
+  {
+    "tag": "dimensionality_reduction",
+    "topic": "preprocessing",
+    "display_name_vi": "Giảm chiều dữ liệu",
+    "question_count": 2
+  },
+  {
+    "tag": "missing_values",
+    "topic": "preprocessing",
+    "display_name_vi": "Xử lý giá trị khuyết (Missing values)",
+    "question_count": 1
+  },
+  {
+    "tag": "outlier_detection",
+    "topic": "preprocessing",
+    "display_name_vi": "Phát hiện ngoại lai và xử lý nhiễu",
+    "question_count": 1
+  },
+  {
+    "tag": "bayes_classification",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Phân loại Bayes",
+    "question_count": 4
+  },
+  {
+    "tag": "mle",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Ước lượng hợp lý cực đại (MLE)",
+    "question_count": 4
+  },
+  {
+    "tag": "observed_variable",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Biến quan sát được",
+    "question_count": 4
+  },
+  {
+    "tag": "map",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Ước lượng hậu nghiệm cực đại (MAP)",
+    "question_count": 2
+  },
+  {
+    "tag": "prior_posterior",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Xác suất tiền nghiệm và hậu nghiệm",
+    "question_count": 2
+  },
+  {
+    "tag": "uncertainty",
+    "topic": "probabilistic_model",
+    "display_name_vi": "Sự không chắc chắn trong mô hình hóa dữ liệu",
+    "question_count": 1
+  },
+  {
+    "tag": "random_forest_basics",
+    "topic": "random_forest",
+    "display_name_vi": "Kiến thức cơ bản về Rừng ngẫu nhiên (Random Forest)",
+    "question_count": 4
+  },
+  {
+    "tag": "svm_regularization_c",
+    "topic": "svm",
+    "display_name_vi": "Tham số điều chuẩn C trong SVM",
+    "question_count": 5
+  },
+  {
+    "tag": "slack_variable",
+    "topic": "svm",
+    "display_name_vi": "Biến bù (Slack variable) trong SVM",
+    "question_count": 3
+  },
+  {
+    "tag": "hard_margin_svm",
+    "topic": "svm",
+    "display_name_vi": "Hard-margin SVM",
+    "question_count": 2
+  },
+  {
+    "tag": "support_vector",
+    "topic": "svm",
+    "display_name_vi": "Vector hỗ trợ (Support vector)",
+    "question_count": 2
+  },
+  {
+    "tag": "svm_dual_problem",
+    "topic": "svm",
+    "display_name_vi": "Bài toán đối ngẫu và nhân tử Lagrange trong SVM",
+    "question_count": 2
+  },
+  {
+    "tag": "svm_basics",
+    "topic": "svm",
+    "display_name_vi": "Kiến thức cơ bản về SVM",
+    "question_count": 1
+  }
+]

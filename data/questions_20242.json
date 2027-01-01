@@ -1,0 +1,1515 @@
+[
+  {
+    "id": "ML_20242_001",
+    "stt": 1,
+    "source": "20242",
+    "topic": "linear_regression",
+    "tag": "regression_generalization",
+    "type": "multiple_choice",
+    "question": "Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính"
+      },
+      {
+        "id": "B",
+        "text": "$f^*(x)$ có thể bị overfitting"
+      },
+      {
+        "id": "C",
+        "text": "$f^*(x)$ có thể bị underfitting"
+      },
+      {
+        "id": "D",
+        "text": "$f^*(x)$ có thể có khả năng tổng quát hoá cao"
+      },
+      {
+        "id": "E",
+        "text": "$f^*(x)$ có thể có khả năng tổng quát hoá tệ"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Câu hỏi tìm các phát biểu **SAI** khi mô hình hồi quy tuyến tính $f^*(x)$ đạt **lỗi thực nghiệm bằng 0**:\n- **A (SAI → Chọn):** Lỗi thực nghiệm bằng $0$ trên tập huấn luyện không đảm bảo $f^*(x)$ có khả năng tổng quát hóa cao nhất trên dữ liệu chưa thấy (một hàm tuyến tính khác có hiệu chỉnh có thể tổng quát tốt hơn khi dữ liệu có nhiễu).\n- **B (Đúng), E (Đúng):** Khớp $100\\%$ dữ liệu huấn luyện (kể cả nhiễu hoặc khi số chiều lớn) rất dễ dẫn đến overfitting và khả năng tổng quát hóa tệ.\n- **C (SAI → Chọn):** Lỗi huấn luyện (thực nghiệm) đã bằng $0$ (khớp hoàn toàn tập huấn luyện), nên mô hình không ở trạng thái underfitting.\n- **D (Đúng):** Nếu dữ liệu thực sự tuyến tính và không nhiễu, $f^*(x)$ vẫn có thể đạt khả năng tổng quát hóa cao.\n\nDo đó, các đáp án cần chọn là **A, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_002",
+    "stt": 2,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "classification_metrics",
+    "type": "single_choice",
+    "question": "Độ chính xác phân loại (Classification accuracy) là",
+    "options": [
+      {
+        "id": "A",
+        "text": "Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện"
+      },
+      {
+        "id": "B",
+        "text": "Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu"
+      },
+      {
+        "id": "C",
+        "text": "Độ đo để đo đạc chất lượng của một mô hình phân loại"
+      },
+      {
+        "id": "D",
+        "text": "Một phép chia nhỏ một tập dữ liệu vào một tập các lớp"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Classification accuracy** là độ đo tỷ lệ dự đoán đúng trên tổng số mẫu, dùng để đánh giá chất lượng mô hình phân loại (trên tập huấn luyện, validation hoặc kiểm thử).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      1,
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_003",
+    "stt": 3,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "overfitting",
+    "type": "multiple_choice",
+    "question": "Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặt hệ số hiệu chỉnh (nếu có) bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Huấn luyện trên nhiều dữ liệu hơn"
+      },
+      {
+        "id": "C",
+        "text": "Dùng bước tối ưu/lựa chọn tham số"
+      },
+      {
+        "id": "D",
+        "text": "Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Độ chính xác huấn luyện 99% nhưng trên tập kiểm thử (Kaggle) chỉ đạt 67% là dấu hiệu **quá khớp (overfitting)** rõ rệt:\n- **A (Sai):** Đặt hệ số hiệu chỉnh bằng 0 làm overfitting nặng hơn.\n- **B (Đúng):** Huấn luyện trên nhiều dữ liệu hơn là cách hiệu quả để giảm overfitting.\n- **C (Đúng):** Tối ưu/lựa chọn siêu tham số (ví dụ tăng regularization, chọn mô hình phù hợp qua validation) giúp cải thiện khả năng tổng quát hóa.\n- **D (Sai):** Bỏ bớt dữ liệu làm mô hình càng dễ học vẹt trên phần dữ liệu ít ỏi còn lại.\n\nDo đó, các đáp án đúng là **B, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_004",
+    "stt": 4,
+    "source": "20242",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào sau đây SAI về thuật toán K-means",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm"
+      },
+      {
+        "id": "B",
+        "text": "K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện"
+      },
+      {
+        "id": "C",
+        "text": "K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm"
+      },
+      {
+        "id": "D",
+        "text": "Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm"
+      },
+      {
+        "id": "E",
+        "text": "Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Câu hỏi tìm các phát biểu **SAI** về thuật toán K-means:\n- **A (Đúng):** Khi số lượng cụm $K$ tăng, tổng bình phương khoảng cách tới tâm cụm (lỗi huấn luyện) có xu hướng giảm.\n- **B (SAI → Chọn):** K-means có hàm lỗi mục tiêu rõ ràng (SSE/inertia) và hoàn toàn có thể bị overfitting khi $K$ quá lớn (ví dụ $K = N$).\n- **C (SAI → Chọn):** Tăng số lượng cụm $K$ làm mô hình khớp chi tiết hơn (lỗi giảm), xu hướng tiến về *overfitting* chứ không phải *underfitting*.\n- **D (Đúng):** Độ đo khoảng cách (Euclid, Cosine...) ảnh hưởng trực tiếp tới việc gán cụm và hiệu năng của thuật toán.\n- **E (Đúng):** Kết quả phụ thuộc vào cách khởi tạo tâm cụm ban đầu (có thể hội tụ về các cực tiểu địa phương khác nhau).\n\nDo đó, các đáp án cần chọn là **B, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_005",
+    "stt": 5,
+    "source": "20242",
+    "topic": "decision_tree",
+    "tag": "decision_tree_impurity",
+    "type": "single_choice",
+    "question": "Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới."
+      },
+      {
+        "id": "B",
+        "text": "nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới."
+      },
+      {
+        "id": "C",
+        "text": "nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Khi xây dựng cây quyết định, một thuộc tính kiểm tra tốt (độ phân biệt cao) sẽ chia tập dữ liệu thành các nhánh con thuần nhất hơn, tức là **làm giảm độ hỗn tạp (impurity/entropy)** nhiều nhất.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      2
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_006",
+    "stt": 6,
+    "source": "20242",
+    "topic": "svm",
+    "tag": "hard_margin_svm",
+    "type": "single_choice",
+    "question": "Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm",
+    "options": [
+      {
+        "id": "A",
+        "text": "trên đường phân tách dương"
+      },
+      {
+        "id": "B",
+        "text": "trên đường phân tách âm"
+      },
+      {
+        "id": "C",
+        "text": "nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương"
+      },
+      {
+        "id": "D",
+        "text": "trên đường phân tách âm hoặc đường phân tách dương"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Trong hard-margin SVM, các **vector hỗ trợ** là những điểm huấn luyện nằm gần siêu phẳng phân tách nhất, thỏa mãn $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) = 1$, tức nằm đúng **trên hai siêu phẳng lề (đường phân tách âm hoặc dương)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_007",
+    "stt": 7,
+    "source": "20242",
+    "topic": "clustering",
+    "tag": "clustering_basics",
+    "type": "multiple_choice",
+    "question": "Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này."
+      },
+      {
+        "id": "B",
+        "text": "Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau."
+      },
+      {
+        "id": "C",
+        "text": "Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau."
+      },
+      {
+        "id": "D",
+        "text": "Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Phân cụm là bài toán học không giám sát nhằm gom nhóm các đối tượng tương đồng (phân khúc khách hàng, phân nhóm hành vi người dùng: **B, C**). Dự đoán doanh số (**A**) là hồi quy và dự đoán nắng/mưa (**D**) là phân loại (đều là học có giám sát).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_008",
+    "stt": 8,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "model_selection",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau"
+      },
+      {
+        "id": "B",
+        "text": "Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau"
+      },
+      {
+        "id": "C",
+        "text": "Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **SAI**: Đánh giá mô hình (model evaluation) và lựa chọn mô hình (model selection) liên quan chặt chẽ với nhau — ta đánh giá các ứng viên mô hình/siêu tham số để lựa chọn mô hình tốt nhất, và khi đánh giá một phương pháp thường có bước lựa chọn mô hình lồng bên trong.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_009",
+    "stt": 9,
+    "source": "20242",
+    "topic": "preprocessing",
+    "tag": "normalization",
+    "type": "single_choice",
+    "question": "Chuẩn hóa (Normalization) là quá trình",
+    "options": [
+      {
+        "id": "A",
+        "text": "biến đổi dữ liệu từ một không gian vector này sang không gian vector khác"
+      },
+      {
+        "id": "B",
+        "text": "biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến"
+      },
+      {
+        "id": "C",
+        "text": "thay thế giá trị khuyết (missing values)"
+      },
+      {
+        "id": "D",
+        "text": "xóa ngoại lai (outliers)"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Chuẩn hóa (Normalization)** biến đổi giá trị các thuộc tính vào cùng một khoảng giá trị chung/phổ biến (như $[0, 1]$ hoặc $[-1, 1]$).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      3,
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_010",
+    "stt": 10,
+    "source": "20242",
+    "topic": "random_forest",
+    "tag": "random_forest_basics",
+    "type": "multiple_choice",
+    "question": "Những phát biểu nào sau đây là SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp"
+      },
+      {
+        "id": "B",
+        "text": "Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting)"
+      },
+      {
+        "id": "C",
+        "text": "Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp"
+      },
+      {
+        "id": "D",
+        "text": "Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Câu hỏi tìm các phát biểu **SAI**:\n- **A (Đúng):** Random Forest kết hợp nhiều cây có phương sai cao (dễ quá khớp độc lập) bằng Bagging + chọn ngẫu nhiên đặc trưng để giảm phương sai và hạn chế **quá khớp (overfitting)**.\n- **B (SAI → Chọn):** Kết hợp các cây theo kiểu Bagging/Random Forest chủ yếu làm giảm phương sai (**giảm overfitting**), không phải để xử lý học chưa khớp (underfitting).\n- **C (SAI → Chọn):** Trong Random Forest, các cây thành phần thường được phát triển sâu (không cần cắt tỉa) để giữ bias thấp, sau đó giảm variance/overfitting nhờ lấy trung bình/bỏ phiếu trên nhiều cây.\n- **D (Đúng):** Kết hợp nhiều cây quyết định riêng lẻ (ensemble) cho khả năng tổng quát hóa mạnh hơn nhiều so với từng cây đơn lẻ.\n\nDo đó, các đáp án cần chọn là **B, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_011",
+    "stt": 11,
+    "source": "20242",
+    "topic": "probabilistic_model",
+    "tag": "bayes_classification",
+    "type": "single_choice",
+    "question": "Phân loại Bayes là",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện"
+      },
+      {
+        "id": "B",
+        "text": "Một lớp các thuật toán mà sử dụng information gain"
+      },
+      {
+        "id": "C",
+        "text": "Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Phân loại Bayes** đưa ra quyết định gán nhãn dựa trên việc tính và tối đa hóa **xác suất hậu nghiệm** $P(C_k \\mid \\mathbf{x}) = \\frac{P(\\mathbf{x} \\mid C_k) P(C_k)}{P(\\mathbf{x})}$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_012",
+    "stt": 12,
+    "source": "20242",
+    "topic": "probabilistic_model",
+    "tag": "observed_variable",
+    "type": "single_choice",
+    "question": "Một biến quan sát được có thể biểu diễn",
+    "options": [
+      {
+        "id": "A",
+        "text": "một sự kiện mà có thể quan sát được trong thực tế"
+      },
+      {
+        "id": "B",
+        "text": "một sự kiện mà không thể quan sát được"
+      },
+      {
+        "id": "C",
+        "text": "bất kể thứ gì"
+      },
+      {
+        "id": "D",
+        "text": "một sự kiện mà có thể quan sát được hoặc không"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Trong mô hình xác suất, **biến quan sát được (observed variable)** là biến biểu diễn những đại lượng/sự kiện có thể đo lường, quan sát trực tiếp được trong dữ liệu thực tế (trái ngược với biến ẩn - latent variable).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      4,
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_013",
+    "stt": 13,
+    "source": "20242",
+    "topic": "decision_tree",
+    "tag": "decision_tree_prediction",
+    "type": "single_choice",
+    "question": "Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo) ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "đường đi có độ sâu nhỏ nhất trong cây"
+      },
+      {
+        "id": "B",
+        "text": "một đường đi duy nhất trong cây"
+      },
+      {
+        "id": "C",
+        "text": "đường đi có độ sâu lớn nhất trong cây"
+      },
+      {
+        "id": "D",
+        "text": "tất cả các đường đi trong cây"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Khi dự đoán nhãn cho một mẫu mới trên cây quyết định, tại mỗi nút trong chỉ chọn đúng một nhánh thỏa mãn điều kiện thuộc tính, do đó mẫu chỉ duyệt theo **một đường đi duy nhất từ nút gốc xuống một nút lá**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_014",
+    "stt": 14,
+    "source": "20242",
+    "topic": "svm",
+    "tag": "svm_regularization_c",
+    "type": "single_choice",
+    "question": "Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C \\sum_i \\xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C = 0.001$"
+      },
+      {
+        "id": "B",
+        "text": "$C = 100$"
+      },
+      {
+        "id": "C",
+        "text": "$C = 0.01$"
+      },
+      {
+        "id": "D",
+        "text": "$C = 1$"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Trong soft-margin SVM, $C$ lớn phạt rất nặng các lỗi phân loại/vi phạm lề ($\\xi_i$), ép mô hình tạo lề hẹp để khớp tối đa dữ liệu huấn luyện (kể cả nhiễu), nên dễ dẫn đến **quá khớp (overfitting)**. Trong 4 giá trị, **$C = 100$** lớn nhất nên dễ gây overfitting nhất.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_015",
+    "stt": 15,
+    "source": "20242",
+    "topic": "preprocessing",
+    "tag": "distance_calculation",
+    "type": "single_choice",
+    "question": "Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "7"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      },
+      {
+        "id": "E",
+        "text": "5"
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "explanation": "$$d(X, Y) = \\sqrt{(4 - 1)^2 + (3 - 7)^2} = \\sqrt{9 + 16} = 5$$",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      5
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_016",
+    "stt": 16,
+    "source": "20242",
+    "topic": "svm",
+    "tag": "slack_variable",
+    "type": "multiple_choice",
+    "question": "Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\xi_i$ khác 0",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả các mẫu bị sai lớp"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả các mẫu nằm bên trong lề"
+      },
+      {
+        "id": "C",
+        "text": "Tất cả các mẫu nằm trên siêu phẳng lề"
+      },
+      {
+        "id": "D",
+        "text": "Tất cả các mẫu nằm ngoài lề"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Trong soft-margin SVM, biến bù $\\xi_i \\ge 0$ thỏa mãn $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) \\ge 1 - \\xi_i$:\n- **A (Đúng):** Mẫu bị phân loại sai lớp có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) < 0 \\Rightarrow \\xi_i > 1 > 0$, tức $\\xi_i \\neq 0$.\n- **B (Đúng):** Mẫu nằm bên trong lề có $0 \\le y_i(\\mathbf{w}^T \\mathbf{x}_i + b) < 1 \\Rightarrow 0 < \\xi_i \\le 1$, tức $\\xi_i \\neq 0$.\n- **C (Sai):** Mẫu nằm đúng trên siêu phẳng lề có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) = 1 \\Rightarrow \\xi_i = 0$.\n- **D (Sai):** Mẫu nằm ngoài vùng lề (đúng phía lớp) có $y_i(\\mathbf{w}^T \\mathbf{x}_i + b) > 1 \\Rightarrow \\xi_i = 0$.\n\nDo đó, các đáp án đúng là **A, B**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_017",
+    "stt": 17,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "class_imbalance",
+    "type": "multiple_choice",
+    "question": "Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accuracy"
+      },
+      {
+        "id": "B",
+        "text": "Precision cho từng lớp"
+      },
+      {
+        "id": "C",
+        "text": "Recall cho từng lớp"
+      },
+      {
+        "id": "D",
+        "text": "Trung bình bình phương lỗi (Mean squared error)"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Khi dữ liệu mất cân bằng nghiêm trọng (99.9% spam, 0.1% email thường):\n- **A (Sai):** Một bộ phân loại ngây thơ luôn đoán tất cả là spam vẫn đạt Accuracy 99.9%, nên Accuracy gây đánh giá sai lệch.\n- **B, C (Đúng):** Cần dùng **Precision và Recall cho từng lớp** (đặc biệt lớp thiểu số) để đánh giá thực chất.\n- **D (Sai):** MSE là độ đo cho bài toán hồi quy.\n\nDo đó, các đáp án đúng là **B, C**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_018",
+    "stt": 18,
+    "source": "20242",
+    "topic": "preprocessing",
+    "tag": "missing_values",
+    "type": "multiple_choice",
+    "question": "Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Điền thủ công những ô thiếu dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp"
+      },
+      {
+        "id": "C",
+        "text": "Chuẩn hóa dữ liệu (Normalization)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "- **A (Đúng):** Điền thủ công là một cách xử lý missing value (tốn công sức với dữ liệu lớn).\n- **B (Đúng):** Thay thế giá trị khuyết bằng mean hoặc median (tính trên toàn bộ hoặc các điểm cùng lớp) là kỹ thuật phổ biến.\n- **C (Sai):** Chuẩn hóa không điền giá trị khuyết.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_019",
+    "stt": 19,
+    "source": "20242",
+    "topic": "knn",
+    "tag": "knn_distance",
+    "type": "single_choice",
+    "question": "Những hàm khoảng cách nào sau đây có thể được dùng trong giải thuật học láng giềng gần nhất đối với các biến (thuộc tính) kiểu định danh?\n1. Hàm khoảng cách Hamming\n2. Hàm khoảng cách Manhattan\n3. Hàm khoảng cách Euclidean",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "1 và 3"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      },
+      {
+        "id": "E",
+        "text": "2 và 3"
+      },
+      {
+        "id": "F",
+        "text": "1, 2 và 3"
+      },
+      {
+        "id": "G",
+        "text": "1 và 2"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Với thuộc tính kiểu định danh (nominal/categorical), ta chỉ kiểm tra hai giá trị giống hay khác nhau (bằng $0$ nếu giống, $1$ nếu khác) — đó chính là **khoảng cách Hamming** (1). Manhattan (2) và Euclidean (3) dùng cho biến số/liên tục.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      6,
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_020",
+    "stt": 20,
+    "source": "20242",
+    "topic": "probabilistic_model",
+    "tag": "mle",
+    "type": "multiple_choice",
+    "question": "Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để",
+    "options": [
+      {
+        "id": "A",
+        "text": "thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)"
+      },
+      {
+        "id": "B",
+        "text": "khám phá tri thức của một mô hình đã học"
+      },
+      {
+        "id": "C",
+        "text": "ước lượng khả năng cực đại của một mô hình"
+      },
+      {
+        "id": "D",
+        "text": "học một mô hình từ một tập huấn luyện"
+      },
+      {
+        "id": "E",
+        "text": "suy diễn sự chính xác của một mô hình"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Trong mô hình xác suất, **Ước lượng hợp lý cực đại (MLE)** được sử dụng cho hai bài toán cốt lõi:\n- **A (Đúng):** Thực hiện suy diễn hoặc phán đoán cho một ví dụ/quan sát mới $\\mathbf{x}$ (ví dụ quy tắc phân loại hợp lý cực đại $y^* = \\arg\\max_y P(\\mathbf{x} \\mid y, \\theta)$ hoặc suy diễn biến ẩn $z^* = \\arg\\max_z P(\\mathbf{x} \\mid z, \\theta)$).\n- **B (Sai):** MLE là phương pháp ước lượng tham số và suy diễn, không phải công cụ khám phá tri thức của mô hình đã học.\n- **C (Sai):** Phát biểu gây nhiễu về câu chữ — MLE tìm *tham số/giả thuyết* tối đa hóa hàm hợp lý $P(D \\mid \\theta)$ của dữ liệu quan sát, chứ không phải \"ước lượng khả năng cực đại của một mô hình\".\n- **D (Đúng):** Là nguyên lý cơ bản để học (ước lượng tham số) mô hình xác suất từ tập huấn luyện: $\\theta^* = \\arg\\max_\\theta P(D \\mid \\theta)$.\n- **E (Sai):** MLE không suy diễn sự chính xác của mô hình (đó là nhiệm vụ đánh giá mô hình trên tập kiểm thử).\n\nDo đó, các đáp án đúng là **A, D**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_021",
+    "stt": 21,
+    "source": "20242",
+    "topic": "knn",
+    "tag": "knn_parameter_k",
+    "type": "single_choice",
+    "question": "Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?\n1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.\n2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi).",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "1 và 2"
+      },
+      {
+        "id": "D",
+        "text": "Không phải 1, cũng không phải 2"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Cả hai nhận định đều đúng: $K$ quá lớn dễ kéo theo điểm thuộc lớp khác vào tập láng giềng; $K$ quá nhỏ khiến mô hình nhạy cảm với điểm nhiễu.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      7
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_022",
+    "stt": 22,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "overfitting",
+    "type": "multiple_choice",
+    "question": "Quá khớp (Overfitting) có thể do",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhiễu trong dữ liệu"
+      },
+      {
+        "id": "B",
+        "text": "Mô hình đang dùng quá phức tạp"
+      },
+      {
+        "id": "C",
+        "text": "Lựa chọn mô hình không phù hợp"
+      },
+      {
+        "id": "D",
+        "text": "Một lỗi nào đó trong quá trình huấn luyện"
+      },
+      {
+        "id": "E",
+        "text": "Độ phức tạp của bài toán học"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Quá khớp (Overfitting) thường xuất phát từ **nhiễu trong dữ liệu** (**A**), **mô hình quá phức tạp** so với lượng dữ liệu (**B**), hoặc **lựa chọn mô hình/siêu tham số không phù hợp** (**C**). Các lựa chọn D và E quá chung chung/không phải nguyên nhân đặc trưng.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_023",
+    "stt": 23,
+    "source": "20242",
+    "topic": "clustering",
+    "tag": "clustering_basics",
+    "type": "single_choice",
+    "question": "K-means là",
+    "options": [
+      {
+        "id": "A",
+        "text": "một thuật toán giám sát làm việc trên dữ liệu không có nhãn"
+      },
+      {
+        "id": "B",
+        "text": "một thuật toán giám sát làm việc trên dữ liệu có nhãn"
+      },
+      {
+        "id": "C",
+        "text": "một thuật toán không giám sát làm việc trên dữ liệu có nhãn"
+      },
+      {
+        "id": "D",
+        "text": "một thuật toán không giám sát làm việc trên dữ liệu không có nhãn"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "**K-means** là thuật toán phân cụm kinh điển thuộc nhóm **học không giám sát (unsupervised learning)**, chỉ dùng đặc trưng đầu vào của dữ liệu không cần nhãn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_024",
+    "stt": 24,
+    "source": "20242",
+    "topic": "linear_regression",
+    "tag": "ols",
+    "type": "single_choice",
+    "question": "Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $\\mathbf{w}^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbf{w}^* = \\arg \\min_{\\mathbf{w}} \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbf{w}^* = \\arg \\min_{\\mathbf{w}} \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbf{w}^* = \\arg \\min_{\\mathbf{w}} \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|\\mathbf{w}\\|_2^2$"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Phương pháp bình phương tối thiểu (OLS) tìm $\\mathbf{w}^*$ cực tiểu hóa tổng bình phương phần dư $\\sum_{i=1}^M (y_i - \\hat{y}_i)^2$ (không có số hạng hiệu chỉnh $\\lambda \\|\\mathbf{w}\\|_2^2$).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_025",
+    "stt": 25,
+    "source": "20242",
+    "topic": "knn",
+    "tag": "knn_complexity",
+    "type": "single_choice",
+    "question": "Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random forests"
+      },
+      {
+        "id": "B",
+        "text": "Neural nets"
+      },
+      {
+        "id": "C",
+        "text": "linear SVM"
+      },
+      {
+        "id": "D",
+        "text": "K-NN"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "K-NN thuộc nhóm **học lười (lazy learning)**: giai đoạn huấn luyện chỉ đơn giản lưu trữ tập dữ liệu (độ phức tạp $O(1)$ hoặc $O(N)$ sao chép), gần như không tốn chi phí tính toán tối ưu mô hình như Random Forests, Linear SVM hay Neural Nets.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      8,
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_026",
+    "stt": 26,
+    "source": "20242",
+    "topic": "preprocessing",
+    "tag": "preprocessing_basics",
+    "type": "single_choice",
+    "question": "Phát biểu nào sau đây sai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc"
+      },
+      {
+        "id": "B",
+        "text": "Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước"
+      },
+      {
+        "id": "C",
+        "text": "Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Câu hỏi tìm phát biểu **SAI**: Các thao tác tiền xử lý như làm sạch nhiễu, rời rạc hóa, gộp nhóm, giảm chiều thường làm **mất một phần thông tin** chi tiết của dữ liệu thô (nhằm giữ lại thông tin hữu ích). Vì vậy nói tiền xử lý giữ *toàn bộ* thông tin gốc là **sai**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_027",
+    "stt": 27,
+    "source": "20242",
+    "topic": "knn",
+    "tag": "knn_complexity",
+    "type": "multiple_choice",
+    "question": "Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới."
+      },
+      {
+        "id": "B",
+        "text": "Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới."
+      },
+      {
+        "id": "C",
+        "text": "Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học."
+      },
+      {
+        "id": "D",
+        "text": "Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "- **A, B (Sai):** k-NN là lazy learning, không học mô hình tham số tường minh.\n- **C (Sai), D (Đúng):** Khi dự đoán, k-NN chuẩn phải tính khoảng cách từ điểm kiểm thử tới toàn bộ $N$ ví dụ học, nên độ phức tạp phụ thuộc trực tiếp vào $N$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_028",
+    "stt": 28,
+    "source": "20242",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Xét tập huấn luyện như sau ghi lại các trường hợp khách hàng có hay không mua máy tính. Mỗi ví dụ huấn luyện được biểu diễn bởi 3 thuộc tính:\n- Age: mức độ tuổi của khách hàng,\n- Income: mức độ thu nhập của khách hàng,\n- Buy a computer: khách hàng mua hay không mua máy tính.\n\n| Age | Income | Buy a computer |\n|---|---|---|\n| Young | Low | No |\n| Young | High | Yes |\n| Medium | Low | Yes |\n| Old | Low | No |\n| Old | High | Yes |\n| Old | High | Yes |\n| Medium | High | Yes |\n| Young | Low | No |\n| Young | High | Yes |\n| Old | Low | No |\n\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Income"
+      },
+      {
+        "id": "B",
+        "text": "Age"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Tập dữ liệu gồm $10$ mẫu: $6$ `Yes`, $4$ `No`. Entropy tổng thể:\n$$H(S) = -\\frac{6}{10}\\log_2\\frac{6}{10} - \\frac{4}{10}\\log_2\\frac{4}{10} \\approx 0.9710$$\n\n- **Xét thuộc tính Age:**\n  - `Young` (4 mẫu: 2 Yes, 2 No) $\\Rightarrow H = 1.0000$\n  - `Medium` (2 mẫu: 2 Yes, 0 No) $\\Rightarrow H = 0.0000$\n  - `Old` (4 mẫu: 2 Yes, 2 No) $\\Rightarrow H = 1.0000$\n  - $H(S \\mid \\text{Age}) = \\frac{4}{10}(1) + \\frac{2}{10}(0) + \\frac{4}{10}(1) = 0.8000 \\Rightarrow IG(\\text{Age}) = 0.9710 - 0.8000 = 0.1710$.\n\n- **Xét thuộc tính Income:**\n  - `Low` (5 mẫu: 1 Yes, 4 No) $\\Rightarrow H = -\\frac{1}{5}\\log_2\\frac{1}{5} - \\frac{4}{5}\\log_2\\frac{4}{5} \\approx 0.7219$\n  - `High` (5 mẫu: 5 Yes, 0 No) $\\Rightarrow H = 0.0000$\n  - $H(S \\mid \\text{Income}) = \\frac{5}{10}(0.7219) + \\frac{5}{10}(0) \\approx 0.3610 \\Rightarrow IG(\\text{Income}) = 0.9710 - 0.3610 = 0.6100$.\n\nVì $IG(\\text{Income}) > IG(\\text{Age})$, thuộc tính được chọn làm nút gốc là **Income**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      9,
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_029",
+    "stt": 29,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "holdout_stratified_sampling",
+    "type": "single_choice",
+    "question": "Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé"
+      },
+      {
+        "id": "B",
+        "text": "Ảnh hưởng xấu của thời gian đánh giá"
+      },
+      {
+        "id": "C",
+        "text": "Ảnh hưởng xấu của sự mất cân bằng giữa các lớp"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Phương pháp **Hold-out** chia ngẫu nhiên tập dữ liệu thành tập huấn luyện và tập kiểm thử nên có thể làm tỷ lệ các lớp bị lệch (đặc biệt khi dữ liệu mất cân bằng lớp). **Lấy mẫu phân tầng (stratified sampling)** bảo toàn tỷ lệ từng lớp trong cả hai tập, khắc phục nhược điểm này.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_030",
+    "stt": 30,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "underfitting",
+    "type": "single_choice",
+    "question": "Hãy chọn phát biểu đúng về Kém khớp (Underfitting)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả các lựa chọn khác là sai"
+      },
+      {
+        "id": "C",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      },
+      {
+        "id": "D",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "**Kém khớp (Underfitting)** xảy ra khi mô hình quá đơn giản không nắm bắt được quy luật của dữ liệu, dẫn đến hiệu năng kém trên **cả tập huấn luyện lẫn dữ liệu tương lai**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      10,
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_031",
+    "stt": 31,
+    "source": "20242",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "single_choice",
+    "question": "Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      },
+      {
+        "id": "B",
+        "text": "Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính"
+      },
+      {
+        "id": "C",
+        "text": "Đúng"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "**Đúng**. Học máy (Machine Learning) cung cấp các phương pháp học mô hình từ dữ liệu quá khứ để phân tích và dự đoán cho các quan sát mới trong tương lai (không nhằm tăng tốc phần cứng máy tính).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_032",
+    "stt": 32,
+    "source": "20242",
+    "topic": "introduction",
+    "tag": "ml_basics",
+    "type": "multiple_choice",
+    "question": "Một máy học có thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai"
+      },
+      {
+        "id": "B",
+        "text": "Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra"
+      },
+      {
+        "id": "C",
+        "text": "Học mà không cần dữ liệu"
+      },
+      {
+        "id": "D",
+        "text": "Phán đoán mà không cần học từ dữ liệu"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Máy học phân tích dữ liệu đã cho để tạo phán đoán tương lai (**A**) và trong học có giám sát là học một hàm ánh xạ từ đầu vào sang đầu ra (**B**). Máy học luôn cần dữ liệu (**C, D sai**).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_033",
+    "stt": 33,
+    "source": "20242",
+    "topic": "decision_tree",
+    "tag": "id3",
+    "type": "single_choice",
+    "question": "Giải thuật học cây quyết định ID3 ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "có thể dùng cho bài toán phân loại"
+      },
+      {
+        "id": "B",
+        "text": "có thể dùng cho cả bài toán phân loại và bài toán hồi quy"
+      },
+      {
+        "id": "C",
+        "text": "không thể dùng cho bài toán phân loại cũng như bài toán hồi quy"
+      },
+      {
+        "id": "D",
+        "text": "có thể dùng cho bài toán hồi quy"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Thuật toán **ID3** sử dụng Entropy và Information Gain trên nhãn lớp rời rạc, nên **chỉ dùng cho bài toán phân loại** (không dùng cho hồi quy như CART).",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      11
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_034",
+    "stt": 34,
+    "source": "20242",
+    "topic": "clustering",
+    "tag": "kmeans_properties",
+    "type": "true_false",
+    "question": "K-means điều chỉnh số lượng cụm một cách tự động?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Sai**. Trong K-means, số lượng cụm $K$ là siêu tham số phải được người dùng chỉ định trước, thuật toán không tự động điều chỉnh $K$.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_035",
+    "stt": 35,
+    "source": "20242",
+    "topic": "introduction",
+    "tag": "hypothesis_space",
+    "type": "single_choice",
+    "question": "Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x; \\mathbf{w}) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ không gian hàm $\\mathbf{F}$, trong đó $\\mathbf{w} = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $\\mathbf{W}$. Ta có thể nói gì về $\\mathbf{F}$ và $\\mathbf{W}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chúng có thể giao nhau"
+      },
+      {
+        "id": "B",
+        "text": "Chúng không giao nhau"
+      },
+      {
+        "id": "C",
+        "text": "Ta không thể nói chúng giao nhau hay không giao nhau"
+      },
+      {
+        "id": "D",
+        "text": "Chúng là một"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "$\\mathbf{F}$ là tập hợp các **hàm số** $f(x; \\mathbf{w})$, còn $\\mathbf{W}$ là tập hợp các **vectơ tham số** $\\mathbf{w} \\in \\mathbb{R}^{n+1}$. Về bản chất toán học, một không gian hàm và một không gian vectơ tham số hữu hạn chiều gồm các đối tượng khác loại nên **chúng không giao nhau**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_036",
+    "stt": 36,
+    "source": "20242",
+    "topic": "linear_regression",
+    "tag": "linear_regression_basics",
+    "type": "single_choice",
+    "question": "Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mô hình phi tham số"
+      },
+      {
+        "id": "B",
+        "text": "Mô hình tuyến tính"
+      },
+      {
+        "id": "C",
+        "text": "Mô hình phi tuyến"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ là tổ hợp tuyến tính theo cả biến đầu vào $x_j$ và các tham số $w_j$, nên thuộc lớp **mô hình tuyến tính (linear model)**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_037",
+    "stt": 37,
+    "source": "20242",
+    "topic": "model_assessment",
+    "tag": "overfitting",
+    "type": "single_choice",
+    "question": "Hãy chọn phát biểu đúng về Quá khớp (Overfitting)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      },
+      {
+        "id": "B",
+        "text": "Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai"
+      },
+      {
+        "id": "C",
+        "text": "Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn"
+      },
+      {
+        "id": "D",
+        "text": "Tất cả các lựa chọn khác là sai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "**Quá khớp (Overfitting)** xảy ra khi mô hình học quá sát (kể cả nhiễu) trên tập huấn luyện nên lỗi huấn luyện rất thấp, nhưng khả năng tổng quát hóa kém nên sai số trên dữ liệu mới (tập kiểm thử/tương lai) cao hơn.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      12,
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_038",
+    "stt": 38,
+    "source": "20242",
+    "topic": "linear_regression",
+    "tag": "ols",
+    "type": "true_false",
+    "question": "Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng"
+      },
+      {
+        "id": "B",
+        "text": "Sai"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Phát biểu là **Sai**. Phương pháp bình phương tối thiểu thông thường (OLS) áp dụng được cho mọi hệ số góc/hệ số hồi quy (dương, âm hoặc bằng 0) miễn là bài toán có nghiệm tối thiểu hóa tổng bình phương sai số.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  },
+  {
+    "id": "ML_20242_039",
+    "stt": 39,
+    "source": "20242",
+    "topic": "clustering",
+    "tag": "kmeans_calculation",
+    "type": "single_choice",
+    "question": "Cho tập dữ liệu gồm các điểm dữ liệu sau: $A = (0; 2)$, $B = (0; 1)$ và $C = (1; 0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A$ và $C$"
+      },
+      {
+        "id": "B",
+        "text": "$A$ và $B$"
+      },
+      {
+        "id": "C",
+        "text": "$A$ và trung điểm $BC$"
+      },
+      {
+        "id": "D",
+        "text": "$C$ và trung điểm $AB$"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Khởi tạo hai tâm cụm tại $c_1^{(0)} = A(0; 2)$ và $c_2^{(0)} = B(0; 1)$.\n\n- **Lần lặp 1 (gán cụm):**\n  - Với $A(0; 2)$: $d(A, c_1) = 0 < d(A, c_2) = 1 \\Rightarrow A \\in C_1$.\n  - Với $B(0; 1)$: $d(B, c_2) = 0 < d(B, c_1) = 1 \\Rightarrow B \\in C_2$.\n  - Với $C(1; 0)$: $d(C, A) = \\sqrt{1^2 + (-2)^2} = \\sqrt{5} \\approx 2.236$, $d(C, B) = \\sqrt{1^2 + (-1)^2} = \\sqrt{2} \\approx 1.414 \\Rightarrow C \\in C_2$.\n- **Cập nhật tâm cụm:** $c_1^{(1)} = A(0; 2)$, $c_2^{(1)} = \\frac{B + C}{2} = (0.5; 0.5)$ (trung điểm $BC$).\n- **Lần lặp 2:** $d(A, c_1^{(1)}) = 0$, $d(B, c_2^{(1)}) = \\frac{\\sqrt{2}}{2} < d(B, c_1^{(1)}) = 1$, $d(C, c_2^{(1)}) = \\frac{\\sqrt{2}}{2} < d(C, c_1^{(1)}) = \\sqrt{5}$. Các cụm không đổi nên thuật toán hội tụ tại **$A$ và trung điểm $BC$**.",
+    "has_image": false,
+    "images": [],
+    "source_pages": [
+      13
+    ],
+    "needs_review": false,
+    "review_note": "",
+    "answer_source": "ai_generated"
+  }
+]
